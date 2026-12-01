@@ -2,7 +2,7 @@ name: Generate Astro EPG
 
 on:
   schedule:
-    - cron: '17 4 * * *'
+    - cron: '17 7 * * *'
       timezone: 'Asia/Kuala_Lumpur'
   workflow_dispatch:
 
