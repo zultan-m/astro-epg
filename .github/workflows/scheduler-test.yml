@@ -4,7 +4,8 @@ name: Astro EPG Scheduler Test
 on:
   schedule:
     - cron: '*/15 * * * *'
-      timezone: 'Asia/Kuala_Lumpur'
+
+  workflow_dispatch:
 
 jobs:
   scheduler-check:
