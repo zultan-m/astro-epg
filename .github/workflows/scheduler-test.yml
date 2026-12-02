@@ -1,0 +1,23 @@
+
+name: Astro EPG Scheduler Test
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+      timezone: 'Asia/Kuala_Lumpur'
+
+jobs:
+  scheduler-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Record Scheduler Execution
+        run: |
+          echo "================================"
+          echo "ASTRO EPG SCHEDULER TEST"
+          echo "Event: ${{ github.event_name }}"
+          echo "Scheduled: ${{ github.event.schedule }}"
+          echo "UTC Time: $(date -u)"
+          echo "Malaysia Time: $(TZ=Asia/Kuala_Lumpur date)"
+          echo "Scheduler execution: SUCCESS"
+          echo "================================"
