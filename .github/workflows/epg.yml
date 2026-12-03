@@ -2,8 +2,9 @@ name: Generate Astro EPG
 
 on:
   schedule:
-    - cron: '17 7 * * 0-6'
-      timezone: 'Asia/Kuala_Lumpur'
+    # ONE-TIME TEST: 02:00 UTC on 3 Dec 2026 = 10:00 MYT on 3 Dec 2026.
+    # After this test, restore the permanent daily schedule.
+    - cron: '0 2 3 12 *'
   workflow_dispatch:
   repository_dispatch:
     types: [astro-epg-daily]
@@ -34,7 +35,6 @@ jobs:
           $utcNow = [DateTime]::UtcNow
           $malaysiaTimeZone = [TimeZoneInfo]::FindSystemTimeZoneById('Singapore Standard Time')
           $malaysiaNow = [TimeZoneInfo]::ConvertTimeFromUtc($utcNow, $malaysiaTimeZone)
-
           Write-Host "=============================================="
           Write-Host "ASTRO EPG WORKFLOW START"
           Write-Host "Event          : $env:GITHUB_EVENT_NAME"
@@ -59,7 +59,6 @@ jobs:
           Write-Host 'Starting epg.exe...'
           & '.\epg.exe'
           $epgExitCode = $LASTEXITCODE
-
           Write-Host ''
           Write-Host '========== EPG LOG =========='
           if (Test-Path -LiteralPath '.\epg.log' -PathType Leaf) {
@@ -73,7 +72,6 @@ jobs:
           if ($epgExitCode -ne 0) {
             throw "epg.exe failed with exit code $epgExitCode."
           }
-
           Write-Host 'epg.exe completed successfully.'
 
       - name: Commit and push generated files
@@ -91,7 +89,6 @@ jobs:
 
           git diff --cached --quiet
           $diffExitCode = $LASTEXITCODE
-
           if ($diffExitCode -eq 0) {
             Write-Host 'No generated changes to commit.'
           }
@@ -105,7 +102,6 @@ jobs:
             if ($LASTEXITCODE -ne 0) {
               throw 'git push failed. Check repository Actions write permission and branch rules.'
             }
-
             Write-Host 'Generated files committed and pushed successfully.'
           }
           else {
@@ -121,7 +117,6 @@ jobs:
           $utcNow = [DateTime]::UtcNow
           $malaysiaTimeZone = [TimeZoneInfo]::FindSystemTimeZoneById('Singapore Standard Time')
           $malaysiaNow = [TimeZoneInfo]::ConvertTimeFromUtc($utcNow, $malaysiaTimeZone)
-
           Write-Host "=============================================="
           Write-Host 'ASTRO EPG WORKFLOW FINISHED'
           Write-Host "Job status : $env:FINAL_JOB_STATUS"
