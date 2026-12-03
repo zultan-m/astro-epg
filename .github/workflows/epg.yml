@@ -1,123 +1,113 @@
 name: Generate Astro EPG
 
 on:
-schedule:
-  - cron: '30 2 3 12 *'
+  schedule:
+    # Temporary test: 3 December 2026, 11:00 AM Malaysia time (03:00 UTC).
+    # Remove or replace this date-specific schedule after the test.
+    - cron: '0 3 3 12 *'
+
   workflow_dispatch:
+
   repository_dispatch:
-    types: [astro-epg-daily]
+    types:
+      - astro-epg-daily
 
 permissions:
   contents: write
 
-# Prevent a manual run and a scheduled run from modifying the same files at once.
+# Prevent overlapping runs from editing and pushing the same repository files.
 concurrency:
-  group: astro-epg-production
+  group: astro-epg-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   build:
-    name: Generate and publish EPG
     runs-on: windows-latest
-    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - name: Record trigger and runner start time
         shell: powershell
         run: |
-          $utcNow = [DateTime]::UtcNow
-          $malaysiaTimeZone = [TimeZoneInfo]::FindSystemTimeZoneById('Singapore Standard Time')
-          $malaysiaNow = [TimeZoneInfo]::ConvertTimeFromUtc($utcNow, $malaysiaTimeZone)
-          Write-Host "=============================================="
-          Write-Host "ASTRO EPG WORKFLOW START"
-          Write-Host "Event          : $env:GITHUB_EVENT_NAME"
-          Write-Host "Scheduled cron : ${{ github.event.schedule }}"
-          Write-Host "Branch         : $env:GITHUB_REF_NAME"
-          Write-Host "Run ID         : $env:GITHUB_RUN_ID"
-          Write-Host "Runner UTC     : $($utcNow.ToString('yyyy-MM-dd HH:mm:ss'))"
-          Write-Host "Runner MYT     : $($malaysiaNow.ToString('yyyy-MM-dd HH:mm:ss'))"
-          Write-Host "=============================================="
+          $utc = [DateTime]::UtcNow
+          $mytZone = [TimeZoneInfo]::FindSystemTimeZoneById('Singapore Standard Time')
+          $myt = [TimeZoneInfo]::ConvertTimeFromUtc($utc, $mytZone)
 
-      - name: Verify EPG executable
+          Write-Host '========================================'
+          Write-Host 'ASTRO EPG WORKFLOW START'
+          Write-Host "Event: ${{ github.event_name }}"
+          Write-Host "Scheduled expression: ${{ github.event.schedule }}"
+          Write-Host "Runner Start UTC: $($utc.ToString('yyyy-MM-dd HH:mm:ss'))"
+          Write-Host "Runner Start MYT: $($myt.ToString('yyyy-MM-dd HH:mm:ss'))"
+          Write-Host "Branch: $env:GITHUB_REF_NAME"
+          Write-Host '========================================'
+
+      - name: Run Astro EPG EXE
         shell: powershell
         run: |
-          if (-not (Test-Path -LiteralPath '.\epg.exe' -PathType Leaf)) {
+          if (-not (Test-Path -LiteralPath '.\epg.exe')) {
             throw 'epg.exe was not found in the repository root.'
           }
-          Write-Host 'epg.exe found.'
 
-      - name: Run Astro EPG
-        shell: powershell
-        run: |
-          Write-Host 'Starting epg.exe...'
-          & '.\epg.exe'
-          $epgExitCode = $LASTEXITCODE
+          Write-Host 'Starting Astro EPG...'
+          & .\epg.exe
+          $exeExitCode = $LASTEXITCODE
+
           Write-Host ''
           Write-Host '========== EPG LOG =========='
-          if (Test-Path -LiteralPath '.\epg.log' -PathType Leaf) {
+          if (Test-Path -LiteralPath '.\epg.log') {
             Get-Content -LiteralPath '.\epg.log'
           }
           else {
-            Write-Warning 'epg.log was not found after epg.exe finished.'
+            Write-Host 'WARNING: epg.log was not created.'
           }
           Write-Host '============================='
 
-          if ($epgExitCode -ne 0) {
-            throw "epg.exe failed with exit code $epgExitCode."
+          if ($exeExitCode -ne 0) {
+            throw "epg.exe failed with exit code $exeExitCode."
           }
-          Write-Host 'epg.exe completed successfully.'
 
-      - name: Commit and push generated files
+      - name: Commit and push updated files
         shell: powershell
         run: |
-          $ErrorActionPreference = 'Stop'
-
           git config user.name 'epg-bot'
           git config user.email 'actions@github.com'
 
-          git add --all
-          if ($LASTEXITCODE -ne 0) {
-            throw 'git add failed.'
-          }
-
+          git add -A
           git diff --cached --quiet
           $diffExitCode = $LASTEXITCODE
+
           if ($diffExitCode -eq 0) {
-            Write-Host 'No generated changes to commit.'
+            Write-Host 'No changes detected. Nothing to commit.'
           }
           elseif ($diffExitCode -eq 1) {
             git commit -m 'Auto update EPG'
             if ($LASTEXITCODE -ne 0) {
-              throw 'git commit failed.'
+              throw 'Git commit failed.'
             }
 
             git push origin "HEAD:$env:GITHUB_REF_NAME"
             if ($LASTEXITCODE -ne 0) {
-              throw 'git push failed. Check repository Actions write permission and branch rules.'
+              throw 'Git push failed. Check repository workflow permissions.'
             }
-            Write-Host 'Generated files committed and pushed successfully.'
           }
           else {
             throw "git diff failed with exit code $diffExitCode."
           }
 
-      - name: Record workflow completion time
+      - name: Record workflow completion
         if: always()
         shell: powershell
-        env:
-          FINAL_JOB_STATUS: ${{ job.status }}
         run: |
-          $utcNow = [DateTime]::UtcNow
-          $malaysiaTimeZone = [TimeZoneInfo]::FindSystemTimeZoneById('Singapore Standard Time')
-          $malaysiaNow = [TimeZoneInfo]::ConvertTimeFromUtc($utcNow, $malaysiaTimeZone)
-          Write-Host "=============================================="
+          $utc = [DateTime]::UtcNow
+          $mytZone = [TimeZoneInfo]::FindSystemTimeZoneById('Singapore Standard Time')
+          $myt = [TimeZoneInfo]::ConvertTimeFromUtc($utc, $mytZone)
+
+          Write-Host '========================================'
           Write-Host 'ASTRO EPG WORKFLOW FINISHED'
-          Write-Host "Job status : $env:FINAL_JOB_STATUS"
-          Write-Host "Finish UTC : $($utcNow.ToString('yyyy-MM-dd HH:mm:ss'))"
-          Write-Host "Finish MYT : $($malaysiaNow.ToString('yyyy-MM-dd HH:mm:ss'))"
-          Write-Host "=============================================="
+          Write-Host "Job status: ${{ job.status }}"
+          Write-Host "Finish UTC: $($utc.ToString('yyyy-MM-dd HH:mm:ss'))"
+          Write-Host "Finish MYT: $($myt.ToString('yyyy-MM-dd HH:mm:ss'))"
+          Write-Host '========================================'
