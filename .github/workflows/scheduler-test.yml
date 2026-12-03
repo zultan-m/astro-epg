@@ -1,4 +1,4 @@
-name: Generate Astro EPG
+name: Generate Astro EPG TEST
 
 on:
   schedule:
