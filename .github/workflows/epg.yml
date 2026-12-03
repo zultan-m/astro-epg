@@ -2,9 +2,8 @@ name: Generate Astro EPG
 
 on:
   schedule:
-    # Temporary test: 3 December 2026, 4:30 PM Malaysia time (08:30 UTC).
-    # This date-specific cron repeats every 3 December; replace it after the test.
-    - cron: '30 8 3 12 *'
+    - cron: '30 9 3 12 *'
+
   workflow_dispatch:
   repository_dispatch:
     types: [astro-epg-daily]
