@@ -24153,8 +24153,8 @@
     <desc lang="en">Back to back comedy clips with a literary or cinematic work of a comic nature that uses themes or methods of comedy and humor.</desc>
   </programme>
   <programme start="20261205123000 +0800" stop="20261205130000 +0800" channel="214.astro">
-    <title lang="en">Kelvi Muyal</title>
-    <desc lang="en">A fun filled comedy show for your viewing pleasure.</desc>
+    <title lang="en">Vaanga Sirikkalam</title>
+    <desc lang="en">Enjoy these comedy scenes featuring some of the most outrages and out of the world comedy scenes.</desc>
   </programme>
   <programme start="20261205130000 +0800" stop="20261205133000 +0800" channel="214.astro">
     <title lang="en">Fun Pannelaam Vaanga</title>
@@ -97716,11 +97716,11 @@
     <title lang="en">(L) PL: Chelsea vs Liverpool</title>
     <desc lang="en">LIVE: Premier League 2026/27: Match Week 14: Chelsea vs Liverpool, from Stamford Bridge.</desc>
   </programme>
-  <programme start="20261205223000 +0800" stop="20261205224000 +0800" channel="810.astro">
+  <programme start="20261205223000 +0800" stop="20261205224500 +0800" channel="810.astro">
     <title lang="en">(L) Postshow</title>
     <desc lang="en">LIVE: Catch team after match interviews, player team news and reports from around the grounds and expert comments and analysis from the Live Studio Team.</desc>
   </programme>
-  <programme start="20261205224000 +0800" stop="20261205230000 +0800" channel="810.astro">
+  <programme start="20261205224500 +0800" stop="20261205230000 +0800" channel="810.astro">
     <title lang="en">(L) Preshow</title>
     <desc lang="en">LIVE: Catch team arrivals, pre-match interviews, player warm-ups, team news and reports from around the grounds and expert comments and analysis from the Live Studio Team.</desc>
   </programme>
