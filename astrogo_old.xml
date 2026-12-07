@@ -572,18 +572,6 @@
     <icon src="http://linear-poster.astro.com.my/prod/logo/PremierSports.png" />
   </channel>
 
-  <programme start="20261206080000 +0800" stop="20261206103000 +0800" channel="100.astro">
-    <title lang="en">Astro C.G.M Singing Competition 2021</title>
-    <desc lang="en">Recapture the power of the Top 5 in their final battle - and witness the rise of the new champion!</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206113000 +0800" channel="100.astro">
-    <title lang="en">Tom Tom Bak 2026</title>
-    <desc lang="en">Tom Tom Bak 2026 membuka tirai dengan bakat unik, kisah bekas bintang cilik Keanu Azman, celoteh si cilik dan persembahan nyanyian penuh warna.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206120000 +0800" channel="100.astro">
-    <title lang="en">Bright Times</title>
-    <desc lang="en">As students dwindle and a mere handful of residents remain, see how the scenic SK Sungai Selangor is striving to stay alive.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="100.astro">
     <title lang="en">Ramarajan</title>
     <desc lang="en">This season, Ramarajan the goldie&#x27;s soul gets swapped in Ramarajan human body and vice versa. A love child from Ramarajan&#x27;s past creates unwanted stress in the budding relationship of father daughter.</desc>
@@ -1600,22 +1588,6 @@
     <title lang="en">Oh My English! Musim Ke-3 (HD)</title>
     <desc lang="en">Oh My English kembali menemui anda dengan musim yang ke-3! Musim ini para pelajar mengembara di luar kawasan sekolah, bergerak ke masa hadapan, dan masa lalu serta lawatan di luar Ayer Dalam.</desc>
   </programme>
-  <programme start="20261206080000 +0800" stop="20261206100000 +0800" channel="101.astro">
-    <title lang="en">(L) Selamat Pagi Malaysia</title>
-    <desc lang="en">Program bual bicara secara langsung memaparkan segmen perbincangan bersama panel jemputan seperti topik semasa, info semasa, kesihatan, pendidikan, filem kita dan wanita.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206103000 +0800" channel="101.astro">
-    <title lang="en">The Makery</title>
-    <desc lang="en">Dalam episod kali ini, The Makery akan membawakan tajuk One Women Band.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="101.astro">
-    <title lang="en">Pocoyo</title>
-    <desc lang="en">Program animasi kanak-kanak tentang Pocoyo, kanak-kanak ingin tahu yang berpakaian biru, bersama rakan-rakannya Pato, Elly, Loula dan Sleepy yang belajar perkara baru sambil berseronok.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206120000 +0800" channel="101.astro">
-    <title lang="en">Cuit Sikit Jangan Sentap</title>
-    <desc lang="en">Rancangan ini mengetengahkan isu golongan muda yang menyentuh nilai-nilai murni dan kerohanian.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="101.astro">
     <title lang="en">Tumit Tinggi 2025</title>
     <desc lang="en">Episod Tumit Tinggi menampilkan Puan Mazvin Jahabardeen dan Eva Woon yang berkongsi inspirasi kejayaan dalam pendidikan serta perniagaan melalui kepimpinan, kreativiti dan ketekunan.</desc>
@@ -2580,26 +2552,6 @@
     <title lang="en">Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah</title>
     <desc lang="en">Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="102.astro">
-    <title lang="en">Sonic Prime</title>
-    <desc lang="en">Sonic terbangun di New Yoke City, versi distopia dari Green Hill yang kini dikuasai oleh Chaos Council-lima versi Dr. Eggman. Ia bertemu versi alternatif teman-temannya yang kini adalah pejuang pemberontak</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206103000 +0800" channel="102.astro">
-    <title lang="en">Tangranimals</title>
-    <desc lang="en">Kisah pengembaraan Geo meneroka planet Tangra, satu tempat yang menakjubkan dengan landskap geometri, bersama rakan-rakannya Tangranimals.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="102.astro">
-    <title lang="en">Arkitek Junior</title>
-    <desc lang="en">Rancangan realiti TV memaparkan arkitek muda yang menzahirkan idea kreatif mereka dalam bidang seni bina.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206115500 +0800" channel="102.astro">
-    <title lang="en">Australian Survivor (Titans Vs Rebels)</title>
-    <desc lang="en">24 peserta Titans and Rebels bersaing dan menyingkirkan ahli jika kalah. Titans dikuasai pakatan pemain veteran Caroline and Mark, manakala Rebels dipimpin Kirby and Feras yang saling menjatuhkan.</desc>
-  </programme>
-  <programme start="20261206115500 +0800" stop="20261206120000 +0800" channel="102.astro">
-    <title lang="en">Shendu Fox Detective</title>
-    <desc lang="en">Di Luoyang, pembunuhan wanita muda mencetuskan huru-hara. Pegawai Hu Zheng Yi menyiasat kes ini bersama pendekar Li Jian Xing yang bermotifkan dendam keluarga, sehingga mereka menjadi sekutu demi keadilan.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="102.astro">
     <title lang="en">Berita Mandarin</title>
     <desc lang="en">Ikuti berita berbahasa Mandarin yang memaparkan perkembangan politik, sosial, ekonomi, sukan, hiburan dan isu-isu semasa.</desc>
@@ -3416,14 +3368,6 @@
     <title lang="en">Sembang Jarak Jauh</title>
     <desc lang="en">Gelagat Tipah dan Kak Ziah, dua jiran di kawasan rumah flat yang gemar bersembang kuat dari pintu rumah masing-masing.</desc>
   </programme>
-  <programme start="20261206094500 +0800" stop="20261206105000 +0800" channel="104.astro">
-    <title lang="en">MeleTOP</title>
-    <desc lang="en">Rancangan hiburan yang padat dengan segala yang &#x27;trendy&#x27; lagi sensasi, dari pentas hiburan tempatan dan antarabangsa. Dihoskan oleh NABIL AHMAD dan rakan pengacaranya pastinya kelakar dan &#x27;meletop&#x27;!</desc>
-  </programme>
-  <programme start="20261206105000 +0800" stop="20261206114900 +0800" channel="104.astro">
-    <title lang="en">Travel With Mommy: Misi Anak Mak</title>
-    <desc lang="en">Saksikan kekecohan Nubhan, Bell Ngasri dan Harris Anuar  melancong bersama ibu mereka dalam Travel with Mommy: Misi Anak Mak!</desc>
-  </programme>
   <programme start="20261206114900 +0800" stop="20261206133000 +0800" channel="104.astro">
     <title lang="en">Jihan Nak Disiplin Anak</title>
     <desc lang="en">Jihan dan suami kalut apabila anak mereka tidak mahu pulang beraya di kampung. Mereka cuba untuk mendisiplinkan anak mereka sebelum hari raya</desc>
@@ -3496,13 +3440,13 @@
     <title lang="en">MegaDrama: Cina Buta</title>
     <desc lang="en">Suami isteri yang selalu bergaduh tetapi saling menyayangi. Sukar untuk mereka berkahwin semula kerana sudah tiga kali bercerai. Apa yang membolehkan mereka berkahwin semula adalah menggunakan &#x27;Cina Buta&#x27;.</desc>
   </programme>
-  <programme start="20261207040000 +0800" stop="20261207054000 +0800" channel="104.astro">
+  <programme start="20261207040000 +0800" stop="20261207053400 +0800" channel="104.astro">
     <title lang="en">Diba Benci Abah</title>
     <desc lang="en">Kisah Diba yang baru berusia 17 tahun tinggal bersama bapanya Borhan yang telah bercerai dengan isterinya lebih dari sepuluh tahun lalu. Lakonan Faizal Hussein dan Eyka Farhana.</desc>
   </programme>
-  <programme start="20261207054000 +0800" stop="20261207060000 +0800" channel="104.astro">
-    <title lang="en">Motif Viral 2019</title>
-    <desc lang="en">Bual bicara komedi yang mengupas apa yang viral dan sepatutnya viral di laman sosial. Interaktif bersama penonton, rancangan ini juga mendengar suara anda melalui hashtag #motifviral.</desc>
+  <programme start="20261207053400 +0800" stop="20261207060000 +0800" channel="104.astro">
+    <title lang="en">Tayangan Perdana Simpan Saja Suamimu Itu</title>
+    <desc lang="en">Tayangan Perdana Simpan Saja Suamimu Itu</desc>
   </programme>
   <programme start="20261207060000 +0800" stop="20261207070000 +0800" channel="104.astro">
     <title lang="en">Uncle Bos Mama</title>
@@ -4335,30 +4279,6 @@
   <programme start="20261213054000 +0800" stop="20261213060000 +0800" channel="104.astro">
     <title lang="en">Motif Viral 2019</title>
     <desc lang="en">Bual bicara komedi yang mengupas apa yang viral dan sepatutnya viral di laman sosial. Interaktif bersama penonton, rancangan ini juga mendengar suara anda melalui hashtag #motifviral.</desc>
-  </programme>
-  <programme start="20261206094000 +0800" stop="20261206095000 +0800" channel="105.astro">
-    <title lang="en">Lepak@Les&#x27;Copaque: Pada Zaman Dahulu</title>
-    <desc lang="en">Kisah Sang Singa yang kacak, Si Helang yang bergaya, Belalang si ahli muzik serta watak lain dengan keistimewaan sendiri. Tidak dilupakan Aki, Aris dan Ara.</desc>
-  </programme>
-  <programme start="20261206095000 +0800" stop="20261206095700 +0800" channel="105.astro">
-    <title lang="en">Lepak@Les&#x27;Copaque: Pada Zaman Dahulu</title>
-    <desc lang="en">Kisah Sang Singa yang kacak, Si Helang yang bergaya, Belalang si ahli muzik serta watak lain dengan keistimewaan sendiri. Tidak dilupakan Aki, Aris dan Ara.</desc>
-  </programme>
-  <programme start="20261206095700 +0800" stop="20261206100000 +0800" channel="105.astro">
-    <title lang="en">Petrosains 2026 Filler</title>
-    <desc lang="en">Jom belajar bersama Petrosains!</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="105.astro">
-    <title lang="en">Romeo Returns</title>
-    <desc lang="en">Konflik antara mereka kini muncul, dari hadirnya ahli Romeo Retro yang baru, Fadhli Masoot menjadikan mereka semakin bersemangat untuk bersaing. Setiap langkah yang diambil penuh dengan persaingan sengit.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206113000 +0800" channel="105.astro">
-    <title lang="en">Kak Kek Ke Kelate</title>
-    <desc lang="en">Dalam episod ini, Kak Kek berkunjung ke pasar ikonik di negeri Kelantan, Pasar Besar Siti Khadijah untuk mencari kuih muih tradisional disamping ingin mencari buah tangan untuk keluarga di Kuala Lumpur.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206120000 +0800" channel="105.astro">
-    <title lang="en">Taste Selebriti</title>
-    <desc lang="en">Rancangan travelog makanan ini memaparkan pengalaman 13 orang artis dan selebriti popular pulang ke kampung halaman masing-masing untuk berkongsi pelbagai juadah makanan tradisi yang terkenal unik.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206130000 +0800" channel="105.astro">
     <title lang="en">Menantu Tanpa Reda</title>
@@ -6052,22 +5972,6 @@
     <title lang="en">Petrosains 2026 Filler</title>
     <desc lang="en">Jom belajar bersama Petrosains!</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="106.astro">
-    <title lang="en">Mawi Jawi</title>
-    <desc lang="en">Peserta akan dikhendaki menulis ayat yang diberikan di dalam tulisan jawi. Bersama pengacara : Mawi &amp; Anas. Tetamu: Muqlis Borhan &amp; Azlan Mubin (Sepak Takraw) &amp; Razman Roslan (Bola Sepak).</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="106.astro">
-    <title lang="en">Pencuri Cinta Kelas Satu</title>
-    <desc lang="en">Pertemuan pertama antara Aira dan Firzal membuatkan Aira bencikan pada Firzal. Tapi di saat Aira kecewa Zulfa belum bersedia untuk berkahwin dengannya, Firzal muncul semula dalam hidup Aira.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206113000 +0800" channel="106.astro">
-    <title lang="en">Ala Kazim Musim 2</title>
-    <desc lang="en">Pada episod ini Dato&#x27; Ustaz Kazim Elias mengupas topik mengenai permasalahan jodoh dan ajal yang menjadi rahsia Allah SWT terhadap setiap hamba yang diciptakanNya di atas muka bumi ini. </desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206120000 +0800" channel="106.astro">
-    <title lang="en">Alif Tanya Mufti</title>
-    <desc lang="en">Alif Satar ditemani oleh Mufti Melaka menawan Sungai Melaka sambil berbual santai tentang harta dan amanah.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206130000 +0800" channel="106.astro">
     <title lang="en">MyQURANTIME 2.0</title>
     <desc lang="en">Program ini membawa pendekatan untuk baca, faham, amal dan hafal ayat-ayat Quran bermula daripada halaman 1 hingga 604.</desc>
@@ -7372,10 +7276,6 @@
     <title lang="en">Indahnya Iman</title>
     <desc lang="en">Azan, zikir &amp; bacaan Al Quran</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206111500 +0800" channel="108.astro">
-    <title lang="en">Neek G.P. &amp; Muthu Mania</title>
-    <desc lang="en">Neek yang bercita-cita untuk menjadi pelumba Formula 1 terunggul bertemu Muthu yang bersedia untuk membantu beliau merealisasikan impiannya. Kenangan lakonan Allahyarham Rosli Khamis (Loloq) dan Radhi Khal</desc>
-  </programme>
   <programme start="20261206111500 +0800" stop="20261206131500 +0800" channel="108.astro">
     <title lang="en">Abang Long Fadil 3</title>
     <desc lang="en">Fadil, pengintip profesional ditugaskan untuk mematahkan geng kongsi gelap terbesar yang ingin menakluki Malaysia. Dapatkah Fadil memyelamatkan negara sebelum terlambat?</desc>
@@ -7755,18 +7655,6 @@
   <programme start="20261213054000 +0800" stop="20261213060000 +0800" channel="108.astro">
     <title lang="en">Kacau The Making Of</title>
     <desc lang="en">Permainan ritual bertukar ngeri. Mereka yang terselamat berjuang nyawa, namun seorang menyimpan rahsia gelap. Saksikan disebalik pembikinan filem KACAU</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="112.astro">
-    <title lang="en">Barakallah</title>
-    <desc lang="en">Barakallah is a tausiah program guided by a host and uztaz who will focus on discussing problems that are often experienced by the community to household problems.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="112.astro">
-    <title lang="en">Cinta Setelah Cinta</title>
-    <desc lang="en">Starla and Niko are a perfect couple with two children. Niko is secretly having an affair with their old friend, Ayu. When Ayu&#x27;s husband, Ilham, catches them, a high-speed chase ends in a tragic accident.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206120000 +0800" channel="112.astro">
-    <title lang="en">Cinta Setelah Cinta</title>
-    <desc lang="en">Starla and Niko are a perfect couple with two children. Niko is secretly having an affair with their old friend, Ayu. When Ayu&#x27;s husband, Ilham, catches them, a high-speed chase ends in a tragic accident.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206130000 +0800" channel="112.astro">
     <title lang="en">Tajwid Cinta</title>
@@ -8471,22 +8359,6 @@
   <programme start="20261213050000 +0800" stop="20261213060000 +0800" channel="112.astro">
     <title lang="en">Cinta Setelah Cinta</title>
     <desc lang="en">Starla and Niko are a perfect couple with two children. Niko is secretly having an affair with their old friend, Ayu. When Ayu&#x27;s husband, Ilham, catches them, a high-speed chase ends in a tragic accident.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206113000 +0800" channel="113.astro">
-    <title lang="en">D&#x27;Academy Asia 4</title>
-    <desc lang="en">Fourth season oh the biggest dangdut singing competition in Asia, attended by participants from several countries in Asia.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206114000 +0800" channel="113.astro">
-    <title lang="en">Music Video 2026</title>
-    <desc lang="en">Dengarkan lagu-lagu hits dari bumi Indonesia yang menarik dan sesuai untuk tontonan seisi keluarga..</desc>
-  </programme>
-  <programme start="20261206114000 +0800" stop="20261206115000 +0800" channel="113.astro">
-    <title lang="en">Music Video 2026</title>
-    <desc lang="en">Dengarkan lagu-lagu hits dari bumi Indonesia yang menarik dan sesuai untuk tontonan seisi keluarga..</desc>
-  </programme>
-  <programme start="20261206115000 +0800" stop="20261206120000 +0800" channel="113.astro">
-    <title lang="en">Music Video 2026</title>
-    <desc lang="en">Dengarkan lagu-lagu hits dari bumi Indonesia yang menarik dan sesuai untuk tontonan seisi keluarga..</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206130000 +0800" channel="113.astro">
     <title lang="en">Gaspol</title>
@@ -9279,26 +9151,6 @@
   <programme start="20261213043500 +0800" stop="20261213060000 +0800" channel="113.astro">
     <title lang="en">Aku Dijebloskan Ke Penjara Oleh Istri Tercinta</title>
     <desc lang="en">Jangan lepaskan peluang menonton telemovie terbaik Indonesia hari ini. </desc>
-  </programme>
-  <programme start="20261206090000 +0800" stop="20261206100000 +0800" channel="114.astro">
-    <title lang="en">Assalamualaikum An-Nisa (L)</title>
-    <desc lang="en">Program yang membawa pelbagai isu hal ehwal wanita and mengangkat ikon Wanita Syurga Saidatina Siti Khadijah RA.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206100500 +0800" channel="114.astro">
-    <title lang="en">Kapsul Jom Dengar Cerita</title>
-    <desc lang="en">Bersama Ustaz Fuad Mokhtar dalam menyelami kisah-kisah penuh ibrah yang dapat dijadikan pedoman untuk kehidupan seharian.</desc>
-  </programme>
-  <programme start="20261206100500 +0800" stop="20261206103000 +0800" channel="114.astro">
-    <title lang="en">Ad Dhuha</title>
-    <desc lang="en">Himpunan doa, zikir, dan bacaan Al-Quran untuk menerangi waktu Dhuha anda.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="114.astro">
-    <title lang="en">Assalamualaikum Motivasi</title>
-    <desc lang="en">Sebuah program bual bicara yang membicarakan topik-topik terkini dan menampilkan tetamu-tetamu undangan dari pelbagai bidang secara santai dan bersahaja</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206120000 +0800" channel="114.astro">
-    <title lang="en">Quran@114</title>
-    <desc lang="en">Program yang bertujuan untuk membawa masyarakat lebih dekat dengan Al-Quran, dengan memudahkan mereka untuk mentadabur dan memahami intipati kitab suci.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206130000 +0800" channel="114.astro">
     <title lang="en">WowShopxTVAlhijrah</title>
@@ -10172,14 +10024,6 @@
     <title lang="en">Quran@114</title>
     <desc lang="en">Program yang bertujuan untuk membawa masyarakat lebih dekat dengan Al-Quran, dengan memudahkan mereka untuk mentadabur dan memahami intipati kitab suci.</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="116.astro">
-    <title lang="en">Seher Hone Ko Hai</title>
-    <desc lang="en">Seher Hone Ko Hai follows Seher, a determined girl fighting for her dream of becoming a doctor, supported by her mother against family pressures and societal norms.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="116.astro">
-    <title lang="en">Dhai Chaal</title>
-    <desc lang="en">A compelling drama that delves into student politics, power struggles, and media influence, revealing how ambition and authority shape life on campus and beyond.</desc>
-  </programme>
   <programme start="20261206110000 +0800" stop="20261206123000 +0800" channel="116.astro">
     <title lang="en">Dhamaal With Pati Patni Aur Panga</title>
     <desc lang="en">Get ready for non-stop fun as celebrity couples take on exciting challenges, hilarious games, and unexpected twists in a battle of love, teamwork, and entertainment!</desc>
@@ -11028,10 +10872,6 @@
     <title lang="en">Mahadev &amp; Sons</title>
     <desc lang="en">Mahadev, a man of principle, runs a strict household as the head of his family. However, his children rebel, and a generational clash ensues.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206120000 +0800" channel="117.astro">
-    <title lang="en">China Gate</title>
-    <desc lang="en">Colonel Puri requests his former fellow army officers court-martialed in disgrace to redeem themselves by rescuing a village from Jageera, an evil bandit.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206150000 +0800" channel="117.astro">
     <title lang="en">Kaho Naa... Pyaar Hai</title>
     <desc lang="en">A young girl meets the doppelganger of her deceased boyfriend and now has a chance to find the people who have murdered him.</desc>
@@ -11247,22 +11087,6 @@
   <programme start="20261213030000 +0800" stop="20261213060000 +0800" channel="117.astro">
     <title lang="en">Saagar</title>
     <desc lang="en">Raja secretly loves Mona, but she is in love with Ravi. However, Ravi&#x27;s grandmother disapproves of their relationship and asks Mona to forget him and marry someone else.</desc>
-  </programme>
-  <programme start="20261206094000 +0800" stop="20261206101000 +0800" channel="120.astro">
-    <title lang="en">Attack on Titan Final Season Part 2</title>
-    <desc lang="en">Deep in the forest, an unlikely rabble of Marley stragglers and island fugitives attempt to set their hatred aside and talk around a campfire without killing each other.</desc>
-  </programme>
-  <programme start="20261206101000 +0800" stop="20261206104000 +0800" channel="120.astro">
-    <title lang="en">Sword Oratoria: Is it Wrong to Try to Pick up Girls in a Dungeon? on the Side</title>
-    <desc lang="en">A day at Monsterphilia turns deadly when some of the monsters escape. While Ais tracks them down, a powerful monster attacks Lefiya and the twins.</desc>
-  </programme>
-  <programme start="20261206104000 +0800" stop="20261206111000 +0800" channel="120.astro">
-    <title lang="en">Sword Oratoria: Is it Wrong to Try to Pick up Girls in a Dungeon? on the Side</title>
-    <desc lang="en">Ais and the others get tangled in a brutal murder on the 18th floor. Meanwhile, Loki and Bete investigate the strange plant creatures involved in the Monsterphilia incident.</desc>
-  </programme>
-  <programme start="20261206111000 +0800" stop="20261206114000 +0800" channel="120.astro">
-    <title lang="en">Reborn as a Space Mercenary: I Woke up Piloting the Strongest Starship!</title>
-    <desc lang="en">Takahiro &#x27;Hiro&#x27; is reborn into his favourite game, commanding the best starship. He journeys across space as a mercenary to fulfil his dream of buying an expensive house with a garden.</desc>
   </programme>
   <programme start="20261206114000 +0800" stop="20261206121000 +0800" channel="120.astro">
     <title lang="en">Full Clearing Another World Under a Goddess With Zero Believers</title>
@@ -12580,26 +12404,6 @@
     <title lang="en">Full Clearing Another World Under a Goddess With Zero Believers</title>
     <desc lang="en">Makoto and his classmates are transported to another world, but he is the only weak one. Pairing up with a forgotten goddess, Noah, Makoto aims for the top using unorthodox methods, hardcore mode!</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="121.astro">
-    <title lang="en">Pokemon the Series: Sun &amp; Moon Ultra Adventures</title>
-    <desc lang="en">Ultra Adventures is the twenty-first season of the anime, following Ash Ketchum and his classmates at the Pokemon School in the Alola region.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206103000 +0800" channel="121.astro">
-    <title lang="en">Pokemon the Series: Sun &amp; Moon Ultra Adventures</title>
-    <desc lang="en">Ultra Adventures is the twenty-first season of the anime, following Ash Ketchum and his classmates at the Pokemon School in the Alola region.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="121.astro">
-    <title lang="en">Pokemon the Series: Sun &amp; Moon Ultra Adventures</title>
-    <desc lang="en">Ultra Adventures is the twenty-first season of the anime, following Ash Ketchum and his classmates at the Pokemon School in the Alola region.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206113000 +0800" channel="121.astro">
-    <title lang="en">Pokemon the Series: Sun &amp; Moon Ultra Adventures</title>
-    <desc lang="en">Ultra Adventures is the twenty-first season of the anime, following Ash Ketchum and his classmates at the Pokemon School in the Alola region.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206120000 +0800" channel="121.astro">
-    <title lang="en">Pokemon the Series: Sun &amp; Moon Ultra Adventures</title>
-    <desc lang="en">Ultra Adventures is the twenty-first season of the anime, following Ash Ketchum and his classmates at the Pokemon School in the Alola region.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="121.astro">
     <title lang="en">Pokemon the Series: Sun &amp; Moon Ultra Adventures</title>
     <desc lang="en">Ultra Adventures is the twenty-first season of the anime, following Ash Ketchum and his classmates at the Pokemon School in the Alola region.</desc>
@@ -13895,22 +13699,6 @@
   <programme start="20261213053000 +0800" stop="20261213060000 +0800" channel="121.astro">
     <title lang="en">Pokemon the Series: Sun &amp; Moon Ultra Adventures</title>
     <desc lang="en">Ultra Adventures is the twenty-first season of the anime, following Ash Ketchum and his classmates at the Pokemon School in the Alola region.</desc>
-  </programme>
-  <programme start="20261206094500 +0800" stop="20261206100000 +0800" channel="122.astro">
-    <title lang="en">TVS Roving Report</title>
-    <desc lang="en">Menjelang PRU DUN Sarawak Ke-13, TVS Roving Report menyelami suara, harapan dan aspirasi rakyat melalui kisah kemanusiaan dari lapangan, merungkai isu yang dekat di hati demi masa depan Sarawak.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="122.astro">
-    <title lang="en">(L) Sarawak Decides 2026</title>
-    <desc lang="en">Sarawak Decides membawakan liputan menyeluruh PRU DUN Sarawak di 82 kawasan, merangkumi landskap politik, isu setempat dan pembangunan, berasaskan fakta dan data, demi menyuarakan aspirasi rakyat.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206111500 +0800" channel="122.astro">
-    <title lang="en">(L) Berita Iban TVS</title>
-    <desc lang="en">Berita Iban memaparkan berita-berita terkini di seluruh Malaysia dalam bahasa Iban</desc>
-  </programme>
-  <programme start="20261206111500 +0800" stop="20261206120000 +0800" channel="122.astro">
-    <title lang="en">Inspirasi Duniamu</title>
-    <desc lang="en">Inspirasi TVS merupakan segmen berita istimewa yang disampaikan oleh selebriti tempatan dengan mengetengahkan laporan berkaitan rakyat, hiburan serta topik trending.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206121500 +0800" channel="122.astro">
     <title lang="en">(L) TVS Tengahari</title>
@@ -15224,30 +15012,6 @@
     <title lang="en">My Journey With Nature</title>
     <desc lang="en">Pengembaraan seorang wanita ke kawasan pendalaman yang belum diterokai diceritakan dalam &#x27;My Journey with Nature&#x27;, yang menampilkan tarikan pelancongan alam semula jadi.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206100000 +0800" channel="146.astro">
-    <title lang="en">Julia Arina (Ulangan)</title>
-    <desc lang="en">Julia Arina, seorang gadis yang periang dan selalu mengimpikan untuk berkahwin dengan lelaki kaya.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206103000 +0800" channel="146.astro">
-    <title lang="en">Santan Cita Rasa Asia (Ulangan)</title>
-    <desc lang="en">Memaparkan pelbagai jenis resipi menarik berasaskan santan.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206104400 +0800" channel="146.astro">
-    <title lang="en">I-Kadazan</title>
-    <desc lang="en">Saksikan berita dalam bahasa Kadazan.</desc>
-  </programme>
-  <programme start="20261206104400 +0800" stop="20261206104500 +0800" channel="146.astro">
-    <title lang="en">Klip Video 1 Minit</title>
-    <desc lang="en">Seleksi klip video menarik khas untuk anda.</desc>
-  </programme>
-  <programme start="20261206104500 +0800" stop="20261206110000 +0800" channel="146.astro">
-    <title lang="en">I-Iban</title>
-    <desc lang="en">Saksikan berita dalam bahasa Iban.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206120000 +0800" channel="146.astro">
-    <title lang="en">Fresh Brew 2026 (Ulangan)</title>
-    <desc lang="en">Sebuah rancangan bual bicara yang mengupas pelbagai isu menarik bersama tetamu jemputan.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="146.astro">
     <title lang="en">Uniknya (Ulangan)</title>
     <desc lang="en">Rancangan menarik khas untuk anda.</desc>
@@ -16444,22 +16208,6 @@
     <title lang="en">Sis, Sayang Kamu (Ulangan)</title>
     <desc lang="en">Mengisahkan 4 wanita yang mempunyai cabaran kehidupan sosial dan percintaan dimana mereka masing-masing berusaha mengejar impian.</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="201.astro">
-    <title lang="en">Nalam Ariya Aaval</title>
-    <desc lang="en">Get to know the most dangerous health related issues facing by Malaysians in this weekly magazine show.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206103000 +0800" channel="201.astro">
-    <title lang="en">Super Taste</title>
-    <desc lang="en">A professional chef prepares and shares a variety of delicious recipes inspired by cuisine from different regions.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="201.astro">
-    <title lang="en">Anal Parakkudhu</title>
-    <desc lang="en">Get to know the best ways to cook Deepavali mouth-watering Deepavali Traditional cuisine and cookies.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206113000 +0800" channel="201.astro">
-    <title lang="en">Bhamalu Sathyabhamalu (TG)</title>
-    <desc lang="en">Interesting game show with women participants.</desc>
-  </programme>
   <programme start="20261206113000 +0800" stop="20261206134500 +0800" channel="201.astro">
     <title lang="en">Ulavacharu Briyani (TG)</title>
     <desc lang="en">A wrong number leads Kalidasa and Gowri to converse with each other, and soon they discover their love for &#x27;kutty dosa&#x27;. Eventually, they fall in love but confusion and misunderstandings ensue.</desc>
@@ -17335,14 +17083,6 @@
   <programme start="20261213055500 +0800" stop="20261213060000 +0800" channel="201.astro">
     <title lang="en">Tamil Kalvi</title>
     <desc lang="en">Step into the vibrant world of Tamil language learning, with easy-to-follow lessons created just for you.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="202.astro">
-    <title lang="en">Motu Patlu 2</title>
-    <desc lang="en">Best friends Motu and Patlu live in Furfuri Nagar and always fall into trouble. To get out of those problems, often due to Motu&#x27;s clumsy actions, they eventually get help from their other friends.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="202.astro">
-    <title lang="en">Vaa Thamizha Vaa</title>
-    <desc lang="en">Debate show where two teams present opposing views on trending social and cultural topics. Each episode encourages healthy discussion, awareness, and understanding</desc>
   </programme>
   <programme start="20261206110000 +0800" stop="20261206123000 +0800" channel="202.astro">
     <title lang="en">Binge Cafe Interview</title>
@@ -19244,14 +18984,6 @@
     <title lang="en">Song Sequence</title>
     <desc lang="en">Stay tuned to the non stop music sequences.</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206103000 +0800" channel="212.astro">
-    <title lang="en">Flash Back</title>
-    <desc lang="en">A compilation of songs from the Tamil movies of the 80s.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206113000 +0800" channel="212.astro">
-    <title lang="en">Latest Hits</title>
-    <desc lang="en">A compilation of latest hit songs from the Tamil movies.</desc>
-  </programme>
   <programme start="20261206113000 +0800" stop="20261206123000 +0800" channel="212.astro">
     <title lang="en">Fresh Beats</title>
     <desc lang="en">A compilation of latest and entertaining songs in recent movies played back to back to entertain the audience.</desc>
@@ -19855,18 +19587,6 @@
   <programme start="20261213043000 +0800" stop="20261213083000 +0800" channel="212.astro">
     <title lang="en">Breakfree</title>
     <desc lang="en">Back to back songs played without anchor cut.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206103000 +0800" channel="214.astro">
-    <title lang="en">Konjam Coffee Neraiya Comedy</title>
-    <desc lang="en">Start out your morning on high note with these hillarious comedy scenes.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="214.astro">
-    <title lang="en">Aanantha Sirippu</title>
-    <desc lang="en">Fun filled topics exclusively for Adithyans.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206113000 +0800" channel="214.astro">
-    <title lang="en">Yogam Rajayogam</title>
-    <desc lang="en">An astrologer predicts the future for people belonging to various sun signs.</desc>
   </programme>
   <programme start="20261206113000 +0800" stop="20261206123000 +0800" channel="214.astro">
     <title lang="en">Sirigama Pathani</title>
@@ -20515,22 +20235,6 @@
   <programme start="20261213053000 +0800" stop="20261213073000 +0800" channel="214.astro">
     <title lang="en">Attrasakka</title>
     <desc lang="en">Enjoy these unforgettable comedy scenes featuring some of the most outrages and out of the world comedy scenes and keep on laughing.</desc>
-  </programme>
-  <programme start="20261206094000 +0800" stop="20261206101000 +0800" channel="215.astro">
-    <title lang="en">7 Mani Seithigal</title>
-    <desc lang="en">The host covers the live political and top socio-economic headlines and various updates from India and worldwide.</desc>
-  </programme>
-  <programme start="20261206101000 +0800" stop="20261206104000 +0800" channel="215.astro">
-    <title lang="en">100/100 Speed News</title>
-    <desc lang="en">The host provides a brief update on the day&#x27;s major stories, which range from politics and business to sports and entertainment.</desc>
-  </programme>
-  <programme start="20261206104000 +0800" stop="20261206111000 +0800" channel="215.astro">
-    <title lang="en">8 Mani Seithigal</title>
-    <desc lang="en">The host covers the live political and top socio-economic headlines and various updates from India and worldwide.</desc>
-  </programme>
-  <programme start="20261206111000 +0800" stop="20261206114000 +0800" channel="215.astro">
-    <title lang="en">100/100 Speed News</title>
-    <desc lang="en">The host provides a brief update on the day&#x27;s major stories, which range from politics and business to sports and entertainment.</desc>
   </programme>
   <programme start="20261206114000 +0800" stop="20261206121000 +0800" channel="215.astro">
     <title lang="en">9 Mani Seithigal</title>
@@ -21832,10 +21536,6 @@
     <title lang="en">News</title>
     <desc lang="en">The host covers the live political and top socio-economic headlines and various updates from India and worldwide.</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206103000 +0800" channel="216.astro">
-    <title lang="en">Kaalai Thaeneer</title>
-    <desc lang="en">Stay tuned to this sequence of interesting movie clips.</desc>
-  </programme>
   <programme start="20261206103000 +0800" stop="20261206133000 +0800" channel="216.astro">
     <title lang="en">Dumm Dumm Dumm</title>
     <desc lang="en">Adhitya and Ganga, who do not wish to marry, slowly start falling in love with each other. However, after their wedding is cancelled due to a family feud, they strive to reunite their families.</desc>
@@ -22503,14 +22203,6 @@
   <programme start="20261213033000 +0800" stop="20261213060000 +0800" channel="217.astro">
     <title lang="en">Amara Deepam</title>
     <desc lang="en">Ashok loses his memory in an accident while trying to save Aruna, his lover. He meets Roopa and the two of them grow close to each other, however, things get complicated when Aruna meets Ashok again.</desc>
-  </programme>
-  <programme start="20261206090000 +0800" stop="20261206100000 +0800" channel="220.astro">
-    <title lang="en">CID</title>
-    <desc lang="en">Led by ACP Pradyuman, Abhijeet, Daya and the CID team, with forensic expert Dr Salunkhe, solve heinous crimes by following every clue. Starring Shivaji Satam, Dayanand Shetty and Aditya Srivastava.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="220.astro">
-    <title lang="en">CID</title>
-    <desc lang="en">Led by ACP Pradyuman, Abhijeet, Daya and the CID team, with forensic expert Dr Salunkhe, solve heinous crimes by following every clue. Starring Shivaji Satam, Dayanand Shetty and Aditya Srivastava.</desc>
   </programme>
   <programme start="20261206110000 +0800" stop="20261206123000 +0800" channel="220.astro">
     <title lang="en">Celebrity Masterchef Tamil</title>
@@ -23231,10 +22923,6 @@
   <programme start="20261213053000 +0800" stop="20261213070000 +0800" channel="220.astro">
     <title lang="en">Tamil Idol</title>
     <desc lang="en">Tamil Idol brings together talented singers from across Tamil Nadu as they compete to become the state&#x27;s next singing sensation.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206110000 +0800" channel="221.astro">
-    <title lang="en">Super Singer</title>
-    <desc lang="en">Hosted by Ma Ka Pa Anand and Shruthika, this milestone season spotlights &#x27;New Gen&#x27; voices mentored by former &#x27;OG&#x27; Super Singer alumni stepping up as judges.</desc>
   </programme>
   <programme start="20261206110000 +0800" stop="20261206123000 +0800" channel="221.astro">
     <title lang="en">Bigg Boss Tamil</title>
@@ -24240,18 +23928,6 @@
     <title lang="en">Ayyanar Thunai Sendra Vaaram</title>
     <desc lang="en">Catch the recap of Ayyanar Thunai drama serial.</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="222.astro">
-    <title lang="en">Sillunu Oru Kaadhal</title>
-    <desc lang="en">DCP Suryakumar is forced to marry underaged Kayalvizhi, a lively girl with quirky beliefs. Can they overcome challenges and lead a normal life?</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206113000 +0800" channel="222.astro">
-    <title lang="en">Bigg Boss Season 10 Unseen</title>
-    <desc lang="en">Behind closed doors, secrets unfold. Bigg Boss exposes the unseen, where raw truths collide with fierce emotions and explosive drama.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206120000 +0800" channel="222.astro">
-    <title lang="en">Abhi Tailor</title>
-    <desc lang="en">Abhirami owns a small tailor shop but her skilled work and dedication gives a new opportunity to take up a job in a high-profile fashion brand. Her life-style changes but can she overcome the obstacles?</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="222.astro">
     <title lang="en">Sillunu Oru Kaadhal</title>
     <desc lang="en">DCP Suryakumar is forced to marry underaged Kayalvizhi, a lively girl with quirky beliefs. Can they overcome challenges and lead a normal life?</desc>
@@ -24831,10 +24507,6 @@
   <programme start="20261213033000 +0800" stop="20261213063000 +0800" channel="222.astro">
     <title lang="en">Bhaskar the Rascal</title>
     <desc lang="en">Aadhi and Shivani are children of single-parents who want to enjoy the happiness of a complete family. In order to achieve this, they try to unite their parents but end up in trouble.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206110000 +0800" channel="223.astro">
-    <title lang="en">Saregamapa Seniors</title>
-    <desc lang="en">Talented singers compete through captivating performances and challenging rounds in their journey to become the Sa Re Ga Ma Pa Seniors Season 6 winner.</desc>
   </programme>
   <programme start="20261206110000 +0800" stop="20261206123000 +0800" channel="223.astro">
     <title lang="en">Saregamapa Seniors</title>
@@ -25940,18 +25612,6 @@
     <title lang="en">Free Ticket</title>
     <desc lang="en">Take a look at a compilation of popular songs and scenes from recently released Tamil movies.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206110000 +0800" channel="241.astro">
-    <title lang="en">Chola Kollai Bommai</title>
-    <desc lang="en">A group of children sets off on a magical adventure where friendship and courage are tested. As they face challenges together, they discover wonder, bravery, and the strength of unity.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206113000 +0800" channel="241.astro">
-    <title lang="en">2 IN 1</title>
-    <desc lang="en">A musical show that features songs from Kollywood movies.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206120000 +0800" channel="241.astro">
-    <title lang="en">Hit List</title>
-    <desc lang="en">Tune in to this entertaining show for the film songs and music reviews.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206143000 +0800" channel="241.astro">
     <title lang="en">The Grand Master</title>
     <desc lang="en">The film revolves around a sanitation worker who helps her son pursue his dream of becoming a chess champion despite poverty and caste discrimination. Starring Abarnathi and Kabali Lingesh</desc>
@@ -26447,10 +26107,6 @@
   <programme start="20261213053000 +0800" stop="20261213060000 +0800" channel="241.astro">
     <title lang="en">Hit List</title>
     <desc lang="en">Tune in to this entertaining show for the film songs and music reviews.</desc>
-  </programme>
-  <programme start="20261206094500 +0800" stop="20261206110000 +0800" channel="300.astro">
-    <title lang="en">Big Insect Disaster</title>
-    <desc lang="en">A train heading towards Shanghai suddenly derails, falling off a cliff. The survivors then have to find a way to escape the attacks of giant centipedes and the eccentric leader of the village.</desc>
   </programme>
   <programme start="20261206110000 +0800" stop="20261206124800 +0800" channel="300.astro">
     <title lang="en">The Extraordinary Alien</title>
@@ -27247,14 +26903,6 @@
   <programme start="20261213042000 +0800" stop="20261213060000 +0800" channel="300.astro">
     <title lang="en">Drug Storm</title>
     <desc lang="en">Vice-captain Xiao Ruolan falls into a trap at the border. Her substitute joins the police to fight Chen Qiang. Real vs fake, bullets fly—who will survive and have the last laugh?</desc>
-  </programme>
-  <programme start="20261206093500 +0800" stop="20261206102500 +0800" channel="305.astro">
-    <title lang="en">Ruse of Engagement</title>
-    <desc lang="en">This drama depicts how the bond between two brothers who work in the Anti-Terrorist Force is eroded by the demands of their harsh job.</desc>
-  </programme>
-  <programme start="20261206102500 +0800" stop="20261206111500 +0800" channel="305.astro">
-    <title lang="en">Short End of the Stick</title>
-    <desc lang="en">Finally free after the end of imperial rule, three palace eunuchs attempt to lead a normal life, but end swindled and sold into servitude.</desc>
   </programme>
   <programme start="20261206111500 +0800" stop="20261206121000 +0800" channel="305.astro">
     <title lang="en">Short End of the Stick</title>
@@ -28135,10 +27783,6 @@
   <programme start="20261213051500 +0800" stop="20261213061000 +0800" channel="305.astro">
     <title lang="en">Limelight Years</title>
     <desc lang="en">On a visit to Taiwan to reconnect with her daughter, an aging diva is inspired to restart her life and put on her most memorable performance yet.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206103000 +0800" channel="306.astro">
-    <title lang="en">Traveling The World In Taiwan</title>
-    <desc lang="en">Ten foreign tour guides take Emerson Tsai &amp; Huang Di Yang on a journey through Taiwan’s international destinations, proving that you can travel the world without leaving the island. </desc>
   </programme>
   <programme start="20261206103000 +0800" stop="20261206133000 +0800" channel="306.astro">
     <title lang="en">Astro Star Quest 2026 - The Next Wave</title>
@@ -29292,14 +28936,6 @@
     <title lang="en">Taiwan No. 1</title>
     <desc lang="en">Explore the wonder that is Taiwan as the hosts share the island&#x27;s most captivating stories. Discover gems from nature, local cuisines &amp; sceneries to history &amp; culture. </desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206101000 +0800" channel="308.astro">
-    <title lang="en">China: Told By Its Trees</title>
-    <desc lang="en">Centering on 5 iconic Chinese tree species—cypress, Chinese scholar tree, mulberry, banyan, &amp; ginkgo. Gain insight into the roots of the culture, the depth of history, &amp; the essence of China. </desc>
-  </programme>
-  <programme start="20261206101000 +0800" stop="20261206120000 +0800" channel="308.astro">
-    <title lang="en">Let&#x27;s Just Go</title>
-    <desc lang="en">Ma Si Chun, Li Qin and Zhang Wan Yi team up for a spontaneous adventure, exploring hidden gems across China with fun games deciding who pays the bill.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="308.astro">
     <title lang="en">Amanda S&#x27;s Taste of the City</title>
     <desc lang="en">Amanda S and Soko travel to the Tohoku region of Japan to learn from local farmers, fishermen, and chefs about their love towards ingredients and life, and bring this spirit back to Hong Kong.</desc>
@@ -30028,10 +29664,6 @@
     <title lang="en">Mysterious Tang Wang City</title>
     <desc lang="en">The first archaeological docu-drama about an ancient city located on the Silk Road, revealing the ruins of a Han-Tang Dynasty capital that disappeared due to the changes of time.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206105000 +0800" channel="309.astro">
-    <title lang="en">The Leakers</title>
-    <desc lang="en">A deadly artificial virus erupts in Malaysia as a pharmaceutical company profits from a monopoly on the cure. Hong Kong and Malaysian police join a journalist and hackers to expose the conspiracy.</desc>
-  </programme>
   <programme start="20261206105000 +0800" stop="20261206130500 +0800" channel="309.astro">
     <title lang="en">Blades of the Guardians: Wind Rises in the Desert</title>
     <desc lang="en">Fugitive bounty hunter Dao Ma escorts the most wanted fugitive across the desert to Chang&#x27;an, only to be drawn into a plot that threatens war between the imperial court and the martial world. </desc>
@@ -30379,14 +30011,6 @@
   <programme start="20261213054500 +0800" stop="20261213073000 +0800" channel="309.astro">
     <title lang="en">The Brotherhood of Rebel</title>
     <desc lang="en">Chai, a triad member, helps his friend Meow flee after Meow&#x27;s attempt to kill his triad boss. 17 years later, their paths cross  when Meow&#x27;s life is in danger again. Will Chai choose loyalty over duty?</desc>
-  </programme>
-  <programme start="20261206094000 +0800" stop="20261206101000 +0800" channel="310.astro">
-    <title lang="en">Hands up</title>
-    <desc lang="en">In this new TVB kids&#x27; show, children play themed games to boost their logic and physical fitness. They also perform on stage, make handicrafts and enjoy parent-child cooking sessions.</desc>
-  </programme>
-  <programme start="20261206101000 +0800" stop="20261206110800 +0800" channel="310.astro">
-    <title lang="en">Threesome</title>
-    <desc lang="en">Starring Mandy Wong, Benjamin Yuen and Jason Chan, this drama depicts how a lawyer sets out to triumph over dissociative identity disorder - by ridding herself of her split personalities.</desc>
   </programme>
   <programme start="20261206110800 +0800" stop="20261206121000 +0800" channel="310.astro">
     <title lang="en">Threesome</title>
@@ -31480,18 +31104,6 @@
     <title lang="en">ChatSAT</title>
     <desc lang="en">Join TVB beauties Yvette Chan, Rachel Chan and Wong Fei as they keep pace with the global pulse, sharing the world&#x27;s hottest trends in technology, arts, medicine, daily life, and the internet.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206095000 +0800" channel="311.astro">
-    <title lang="en">The Trembling Of Cicada</title>
-    <desc lang="en">Ding Ning, Yu Song Fan and Zhao Yi Jie, three legal elites with troubled pasts, clash over complex criminal cases. As they navigate justice, revenge and moral grey areas, rivals become unlikely allies.</desc>
-  </programme>
-  <programme start="20261206095000 +0800" stop="20261206104000 +0800" channel="311.astro">
-    <title lang="en">The Trembling Of Cicada</title>
-    <desc lang="en">Ding Ning, Yu Song Fan and Zhao Yi Jie, three legal elites with troubled pasts, clash over complex criminal cases. As they navigate justice, revenge and moral grey areas, rivals become unlikely allies.</desc>
-  </programme>
-  <programme start="20261206104000 +0800" stop="20261206113000 +0800" channel="311.astro">
-    <title lang="en">The Trembling Of Cicada</title>
-    <desc lang="en">Ding Ning, Yu Song Fan and Zhao Yi Jie, three legal elites with troubled pasts, clash over complex criminal cases. As they navigate justice, revenge and moral grey areas, rivals become unlikely allies.</desc>
-  </programme>
   <programme start="20261206113000 +0800" stop="20261206122000 +0800" channel="311.astro">
     <title lang="en">The Trembling Of Cicada</title>
     <desc lang="en">Ding Ning, Yu Song Fan and Zhao Yi Jie, three legal elites with troubled pasts, clash over complex criminal cases. As they navigate justice, revenge and moral grey areas, rivals become unlikely allies.</desc>
@@ -32408,22 +32020,6 @@
     <title lang="en">War Of Thorns</title>
     <desc lang="en">Adapted from Momo Wu&#x27;s novel, four former best friends reunite after a mysterious letter revives a 7-year-old death mystery. Suicide or murder? Who is the killer, and who seeks revenge?</desc>
   </programme>
-  <programme start="20261206090300 +0800" stop="20261206100300 +0800" channel="316.astro">
-    <title lang="en">Behind the Frame</title>
-    <desc lang="en">With refined and delicate cinematography, this program unveils touching, untold stories and showcases timeless architectural masterpieces that transcend eras and borders.</desc>
-  </programme>
-  <programme start="20261206100300 +0800" stop="20261206103300 +0800" channel="316.astro">
-    <title lang="en">New Wave Cuisine</title>
-    <desc lang="en">Try oil-free healthy cooking with Kevin and Claire, a husband and wife team who prepares natural, healthy and delicious dishes using Taiwan&#x27;s finest ingredients.</desc>
-  </programme>
-  <programme start="20261206103300 +0800" stop="20261206110300 +0800" channel="316.astro">
-    <title lang="en">New Wave Cuisine</title>
-    <desc lang="en">Try oil-free healthy cooking with Kevin and Claire, a husband and wife team who prepares natural, healthy and delicious dishes using Taiwan&#x27;s finest ingredients.</desc>
-  </programme>
-  <programme start="20261206110300 +0800" stop="20261206113300 +0800" channel="316.astro">
-    <title lang="en">Hao&#x27;s Mission</title>
-    <desc lang="en">Join news anchor Tobey as he takes you to experience a plethora of outdoor activities every week. Join him on a walk and play expedition, all over Taiwan!</desc>
-  </programme>
   <programme start="20261206113300 +0800" stop="20261206120300 +0800" channel="316.astro">
     <title lang="en">Xiaomai&#x27;s Health Notes</title>
     <desc lang="en">This show is a guide to the simplest, cheapest and most practical routes to maintaining a healthy life.</desc>
@@ -33092,18 +32688,6 @@
     <title lang="en">CTI Talk Online Forum</title>
     <desc lang="en">Invited top-tier experts to explore the possibilities of permanent peace across the Taiwan Strait and to analyze the collective anxiety within the younger generation.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206100000 +0800" channel="317.astro">
-    <title lang="en">Entertainment News</title>
-    <desc lang="en">Working round the clock this Cantonese entertainment news program features the hottest events, awards, shows, interviews and live.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="317.astro">
-    <title lang="en">Entertainment News</title>
-    <desc lang="en">Working round the clock this Cantonese entertainment news program features the hottest events, awards, shows, interviews and live.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206120000 +0800" channel="317.astro">
-    <title lang="en">Entertainment News</title>
-    <desc lang="en">Working round the clock this Cantonese entertainment news program features the hottest events, awards, shows, interviews and live.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206130000 +0800" channel="317.astro">
     <title lang="en">Entertainment News</title>
     <desc lang="en">Working round the clock this Cantonese entertainment news program features the hottest events, awards, shows, interviews and live.</desc>
@@ -33752,14 +33336,6 @@
     <title lang="en">Entertainment News</title>
     <desc lang="en">Working round the clock this Cantonese entertainment news program features the hottest events, awards, shows, interviews and live.</desc>
   </programme>
-  <programme start="20261206081000 +0800" stop="20261206101000 +0800" channel="319.astro">
-    <title lang="en">On His Majesty&#x27;s Secret Service</title>
-    <desc lang="en">When the Emperor holds a competition to choose a suitor for Princess Rainbow, inventor Royal Dog becomes an unexpected contender, making him a death target!</desc>
-  </programme>
-  <programme start="20261206101000 +0800" stop="20261206111000 +0800" channel="319.astro">
-    <title lang="en">Will Power</title>
-    <desc lang="en">While handling a lawsuit involving a late tycoon&#x27;s will, two famed lawyers played by Moses Chan and Wayne Lai, go to war in a courtroom battle. However, a further storm awaits.</desc>
-  </programme>
   <programme start="20261206111000 +0800" stop="20261206121000 +0800" channel="319.astro">
     <title lang="en">Will Power</title>
     <desc lang="en">While handling a lawsuit involving a late tycoon&#x27;s will, two famed lawyers played by Moses Chan and Wayne Lai, go to war in a courtroom battle. However, a further storm awaits.</desc>
@@ -34384,14 +33960,6 @@
     <title lang="en">Will Power</title>
     <desc lang="en">While handling a lawsuit involving a late tycoon&#x27;s will, two famed lawyers played by Moses Chan and Wayne Lai, go to war in a courtroom battle. However, a further storm awaits.</desc>
   </programme>
-  <programme start="20261206090300 +0800" stop="20261206100300 +0800" channel="320.astro">
-    <title lang="en">All About Health</title>
-    <desc lang="en">How well do you know your body? What should you eat to be healthy and energetic? Are health tips available online reliable? Tune in to this programme as the hosts give you all the answers!</desc>
-  </programme>
-  <programme start="20261206100300 +0800" stop="20261206110300 +0800" channel="320.astro">
-    <title lang="en">Chop Chop Show</title>
-    <desc lang="en">The show invites younger generations to talk about relationship, career, entertainment, current affairs, and all the other popular topics that they care and complain about.</desc>
-  </programme>
   <programme start="20261206110300 +0800" stop="20261206120300 +0800" channel="320.astro">
     <title lang="en">Queen</title>
     <desc lang="en">Paulian Lan hosts this informative guide whose coverage of topics ranging from fashion to marriage makes it tailor-made for ladies.</desc>
@@ -34960,14 +34528,6 @@
     <title lang="en">Super Taste:Family on the Road</title>
     <desc lang="en">A three-generation family travels and explores local cuisine together. Through differing perspectives and shared experiences, they connect across generations with food, fun, and everyday moments.</desc>
   </programme>
-  <programme start="20261206082000 +0800" stop="20261206095000 +0800" channel="321.astro">
-    <title lang="en">Enchanting Shadow</title>
-    <desc lang="en">This seminal film adaptation of a 17th century Pu Songling work is the precursor of the famed &#x27;A Chinese Ghost Story&#x27;.</desc>
-  </programme>
-  <programme start="20261206095000 +0800" stop="20261206114000 +0800" channel="321.astro">
-    <title lang="en">Crippled Avengers</title>
-    <desc lang="en">Chang Cheh presents this ultimate depiction of dysfunctional kung fu masters, overcoming their shortcomings to win the day, one corpse at a time.</desc>
-  </programme>
   <programme start="20261206114000 +0800" stop="20261206131500 +0800" channel="321.astro">
     <title lang="en">Puppy Love</title>
     <desc lang="en">Playfulness abounds and innocence is lost in this tale of two naughty females who grow up and discover boys together.</desc>
@@ -35339,22 +34899,6 @@
   <programme start="20261213045500 +0800" stop="20261213062000 +0800" channel="321.astro">
     <title lang="en">The Swordmates</title>
     <desc lang="en">After a man&#x27;s household pays dearly for his faith in his business rival, he turns to his swordmate and that man&#x27;s son for help.</desc>
-  </programme>
-  <programme start="20261206090300 +0800" stop="20261206094700 +0800" channel="325.astro">
-    <title lang="en">NEWS TIMES 564</title>
-    <desc lang="en">News Times tracks the storyline of current news and unmasks the subject with a wide use of documentaries.</desc>
-  </programme>
-  <programme start="20261206094700 +0800" stop="20261206100300 +0800" channel="325.astro">
-    <title lang="en">My Hong Kong Story</title>
-    <desc lang="en">Share the stories of various Hong Kong dwellers - and be amazed by the charm of these ordinary, yet unique people and the city itself.</desc>
-  </programme>
-  <programme start="20261206100300 +0800" stop="20261206105900 +0800" channel="325.astro">
-    <title lang="en">News on the Hour</title>
-    <desc lang="en">Provides live coverage of news and current affairs from around the world, bringing viewers the latest breaking news.</desc>
-  </programme>
-  <programme start="20261206105900 +0800" stop="20261206110300 +0800" channel="325.astro">
-    <title lang="en">Phoenix Weather Forecast</title>
-    <desc lang="en">Check the Phoenix Weather Forecasts for the major cities around the world.</desc>
   </programme>
   <programme start="20261206110300 +0800" stop="20261206120300 +0800" channel="325.astro">
     <title lang="en">Premium Spectacular</title>
@@ -36663,22 +36207,6 @@
   <programme start="20261213050300 +0800" stop="20261213060300 +0800" channel="325.astro">
     <title lang="en">Premium Spectacular</title>
     <desc lang="en">Treat yourself to a variety of great programmes that provide coverage of the world&#x27;s most exciting cultural social and musical events.</desc>
-  </programme>
-  <programme start="20261206093300 +0800" stop="20261206100300 +0800" channel="326.astro">
-    <title lang="en">Talk With World Leaders</title>
-    <desc lang="en">The programme provides compelling insights into key international figures and shows how they have made an impact on the world.</desc>
-  </programme>
-  <programme start="20261206100300 +0800" stop="20261206105900 +0800" channel="326.astro">
-    <title lang="en">News on the Hour</title>
-    <desc lang="en">Provides live coverage of news and current affairs from around the world, bringing viewers the latest breaking news.</desc>
-  </programme>
-  <programme start="20261206105900 +0800" stop="20261206110300 +0800" channel="326.astro">
-    <title lang="en">Phoenix Weather Forecast</title>
-    <desc lang="en">Check the Phoenix Weather Forecasts for the major cities around the world.</desc>
-  </programme>
-  <programme start="20261206110300 +0800" stop="20261206114700 +0800" channel="326.astro">
-    <title lang="en">News on the Hour</title>
-    <desc lang="en">Provides live coverage of news and current affairs from around the world, bringing viewers the latest breaking news.</desc>
   </programme>
   <programme start="20261206114700 +0800" stop="20261206120300 +0800" channel="326.astro">
     <title lang="en">My Hong Kong Story</title>
@@ -38408,14 +37936,6 @@
     <title lang="en">News Talk</title>
     <desc lang="en">News Talk is packed with subjective, authoritative and unique facts, treating the viewer to a detailed, incisive and informative news feature.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206100000 +0800" channel="333.astro">
-    <title lang="en">I Love Hua Hee</title>
-    <desc lang="en">Yuan Yang, Boey Leong &amp; Apple Kho visit their hometown in Klang alongside the Hua Hee family to bring fun and games as well as the exciting talent show performances.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206120000 +0800" channel="333.astro">
-    <title lang="en">Stars Play Temple Fair</title>
-    <desc lang="en">To promote Taiwan&#x27;s unique cultural arts, celebrities join the art troupe as apprentices, learning their craft, undergoing training and experiencing the local customs and traditions.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206130000 +0800" channel="333.astro">
     <title lang="en">Health With Buddy</title>
     <desc lang="en">This health gameshow has two teams comprising celebrities &amp; other guests taking on a quiz on health &amp; medicine. Watch &amp; learn useful facts!</desc>
@@ -38971,22 +38491,6 @@
   <programme start="20261213050000 +0800" stop="20261213060000 +0800" channel="333.astro">
     <title lang="en">I Love Hua Hee</title>
     <desc lang="en">Our guests Min, Darren Ch&#x27;ng &amp; Leon are out bringing fun to the people of Muar. Freddie rejects Tiong &amp; Ong Kar Ling to form his own team. Who will win?</desc>
-  </programme>
-  <programme start="20261206093300 +0800" stop="20261206100300 +0800" channel="335.astro">
-    <title lang="en">Memory of China</title>
-    <desc lang="en">Memory of China is the first history program of China, the TV program unveils secrets of important historical events, mega projects and the untold stories behind those crucial decisions of this country.</desc>
-  </programme>
-  <programme start="20261206100300 +0800" stop="20261206103300 +0800" channel="335.astro">
-    <title lang="en">Memory of China</title>
-    <desc lang="en">Memory of China is the first history program of China, the TV program unveils secrets of important historical events, mega projects and the untold stories behind those crucial decisions of this country.</desc>
-  </programme>
-  <programme start="20261206103300 +0800" stop="20261206110300 +0800" channel="335.astro">
-    <title lang="en">Memory of China</title>
-    <desc lang="en">Memory of China is the first history program of China, the TV program unveils secrets of important historical events, mega projects and the untold stories behind those crucial decisions of this country.</desc>
-  </programme>
-  <programme start="20261206110300 +0800" stop="20261206113300 +0800" channel="335.astro">
-    <title lang="en">Memory of China</title>
-    <desc lang="en">Memory of China is the first history program of China, the TV program unveils secrets of important historical events, mega projects and the untold stories behind those crucial decisions of this country.</desc>
   </programme>
   <programme start="20261206113300 +0800" stop="20261206120300 +0800" channel="335.astro">
     <title lang="en">Across the Strait</title>
@@ -40104,18 +39608,6 @@
     <title lang="en">China Showbiz</title>
     <desc lang="en">Enjoy a line-up of vibrant cultural performances by China&#x27;s cultural societies and organizations complete with commentaries.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206100000 +0800" channel="336.astro">
-    <title lang="en">Never-Ending Summer</title>
-    <desc lang="en">Zhou Wan and Lu Xixiao fall in love but are torn apart by misunderstanding. Reunited ten years later, they confront the past and rekindle their romance.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="336.astro">
-    <title lang="en">Never-Ending Summer</title>
-    <desc lang="en">Zhou Wan and Lu Xixiao fall in love but are torn apart by misunderstanding. Reunited ten years later, they confront the past and rekindle their romance.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206120000 +0800" channel="336.astro">
-    <title lang="en">Never-Ending Summer</title>
-    <desc lang="en">Zhou Wan and Lu Xixiao fall in love but are torn apart by misunderstanding. Reunited ten years later, they confront the past and rekindle their romance.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206121500 +0800" channel="336.astro">
     <title lang="en">Mysteries of the Glaze Workshop</title>
     <desc lang="en">Young advocate Fang Chenyue joins forces with three remarkable women to investigate a series of mysterious murders, uncovering hidden secrets and conspiracies along the way.</desc>
@@ -41000,22 +40492,6 @@
     <title lang="en">China</title>
     <desc lang="en">Covers key figures and major events from the Spring and Autumn period up to the Tang dynasty.</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="337.astro">
-    <title lang="en">Changing Times: Chinese Traditions And Modern Life</title>
-    <desc lang="en">A look at four decades of China-Brazil cooperation, told through historic moments and the stories of people from both countries.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206103500 +0800" channel="337.astro">
-    <title lang="en">Changing Times: Chinese Traditions And Modern Life</title>
-    <desc lang="en">A look at four decades of China-Brazil cooperation, told through historic moments and the stories of people from both countries.</desc>
-  </programme>
-  <programme start="20261206103500 +0800" stop="20261206110500 +0800" channel="337.astro">
-    <title lang="en">Changing Times: Chinese Traditions And Modern Life</title>
-    <desc lang="en">A look at four decades of China-Brazil cooperation, told through historic moments and the stories of people from both countries.</desc>
-  </programme>
-  <programme start="20261206110500 +0800" stop="20261206113500 +0800" channel="337.astro">
-    <title lang="en">Changing Times: Chinese Traditions And Modern Life</title>
-    <desc lang="en">A look at four decades of China-Brazil cooperation, told through historic moments and the stories of people from both countries.</desc>
-  </programme>
   <programme start="20261206113500 +0800" stop="20261206120500 +0800" channel="337.astro">
     <title lang="en">Changing Times: Chinese Traditions And Modern Life</title>
     <desc lang="en">A look at four decades of China-Brazil cooperation, told through historic moments and the stories of people from both countries.</desc>
@@ -41872,14 +41348,6 @@
     <title lang="en">Bai Shan Zu</title>
     <desc lang="en">Revealing the unique wildlife, ecosystems, and harmonious relationship between nature and people in Baishanzu National Park.</desc>
   </programme>
-  <programme start="20261206091500 +0800" stop="20261206103000 +0800" channel="392.astro">
-    <title lang="en">The Man in the Mask</title>
-    <desc lang="en">A story about a prosecutor who resorts to his fists to solve cases that he cannot resolve through the law alone.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206114500 +0800" channel="392.astro">
-    <title lang="en">Love on the Menu</title>
-    <desc lang="en">A heartwarming family drama about a man and a woman who rebuild their broken families and discover the recipe for love, healing, and togetherness.</desc>
-  </programme>
   <programme start="20261206114500 +0800" stop="20261206130500 +0800" channel="392.astro">
     <title lang="en">Music Bank</title>
     <desc lang="en">Rock to the best tunes in Korea with this top-of-the-charts music show, which comes complete with entertainment news.</desc>
@@ -42660,14 +42128,6 @@
     <title lang="en">Love on the Menu</title>
     <desc lang="en">A heartwarming family drama about a man and a woman who rebuild their broken families and discover the recipe for love, healing, and togetherness.</desc>
   </programme>
-  <programme start="20261206084500 +0800" stop="20261206100000 +0800" channel="393.astro">
-    <title lang="en">Live Up To Your Name</title>
-    <desc lang="en">The best acupuncturist of Joseon, Heo Im, finds himself traveling 400 years into the future, where he meets Choi Yeon Kyung, doctor in a modern hospital.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206113000 +0800" channel="393.astro">
-    <title lang="en">3 Meals A Day: Jeongseon Village</title>
-    <desc lang="en">The cast live in a fishing village three days a week and use whatever food they find there to create three meals a day, while various celebrities from Seoul make guest appearances for dinner.</desc>
-  </programme>
   <programme start="20261206113000 +0800" stop="20261206131500 +0800" channel="393.astro">
     <title lang="en">Seventeen Be The Sun Tour</title>
     <desc lang="en">Experience SEVENTEEN&#x27;s world tour concert featuring dynamic performances and memorable moments shared with CARATs.</desc>
@@ -43055,14 +42515,6 @@
   <programme start="20261213031500 +0800" stop="20261213060000 +0800" channel="393.astro">
     <title lang="en">BTS Love Yourself in New York</title>
     <desc lang="en">Follow pop sensation BTS as they take the stage at the iconic Citi Field in New York City, for the grand finale of their &#x27;Love Yourself&#x27; tour in North America.</desc>
-  </programme>
-  <programme start="20261206090500 +0800" stop="20261206102000 +0800" channel="395.astro">
-    <title lang="en">The Practical Guide to Love</title>
-    <desc lang="en">Based on webtoon, the series follows a woman who goes on a blind date, meets two charming guys, and navigates her feelings to discover true love.</desc>
-  </programme>
-  <programme start="20261206102000 +0800" stop="20261206113500 +0800" channel="395.astro">
-    <title lang="en">The Practical Guide to Love</title>
-    <desc lang="en">Based on webtoon, the series follows a woman who goes on a blind date, meets two charming guys, and navigates her feelings to discover true love.</desc>
   </programme>
   <programme start="20261206113500 +0800" stop="20261206125500 +0800" channel="395.astro">
     <title lang="en">Sixth Sense: B-side</title>
@@ -43551,14 +43003,6 @@
   <programme start="20261213042000 +0800" stop="20261213060500 +0800" channel="395.astro">
     <title lang="en">GBRB: Joy Pops Laugh Pops</title>
     <desc lang="en">Forget about farming or cooking, the GBRB trio are heading overseas this time! Join them on the exciting and bumpy freestyle trip in Mexico.</desc>
-  </programme>
-  <programme start="20261206094000 +0800" stop="20261206112100 +0800" channel="396.astro">
-    <title lang="en">The Game of Queen Bee</title>
-    <desc lang="en">From an actress to former and currently active athletes and a cheerleader, the six females become the Queen Bees.</desc>
-  </programme>
-  <programme start="20261206112100 +0800" stop="20261206115500 +0800" channel="396.astro">
-    <title lang="en">My Military Valentine</title>
-    <desc lang="en">Lloyd has dinner with Lawyer Seo to repay her favour, but Jae-hoon turns out to be the boss of the shop.</desc>
   </programme>
   <programme start="20261206115500 +0800" stop="20261206123600 +0800" channel="396.astro">
     <title lang="en">My Military Valentine</title>
@@ -44128,10 +43572,6 @@
     <title lang="en">Mother and Mom</title>
     <desc lang="en">Feeling anxious after finding out that Ji-a and Young-wook share a close relationship, Ho-kyung decides to make Seo-yoon leave the academy.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206113000 +0800" channel="401.astro">
-    <title lang="en">The Matrix</title>
-    <desc lang="en">When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.</desc>
-  </programme>
   <programme start="20261206113000 +0800" stop="20261206133000 +0800" channel="401.astro">
     <title lang="en">Honey</title>
     <desc lang="en">Honey is a sexy, tough music video choreographer who shakes up her life after her mentor gives her an ultimatum: sleep with him or be blacklisted within their industry.</desc>
@@ -44294,7 +43734,7 @@
   </programme>
   <programme start="20261209234500 +0800" stop="20261210014500 +0800" channel="401.astro">
     <title lang="en">The Usual Suspects</title>
-    <desc lang="en">A survivor recounts an elaborate criminal conspiracy involving the mysterious crime lord Keyser Soze.</desc>
+    <desc lang="en">A survivor recounts an elaborate criminal conspiracy involving the mysterious crime lord Keyser Söze.</desc>
   </programme>
   <programme start="20261210014500 +0800" stop="20261210034500 +0800" channel="401.astro">
     <title lang="en">Teenage Mutant Ninja Turtles II: the Secret of the Ooze</title>
@@ -44310,7 +43750,7 @@
   </programme>
   <programme start="20261210083000 +0800" stop="20261210103000 +0800" channel="401.astro">
     <title lang="en">The Usual Suspects</title>
-    <desc lang="en">A survivor recounts an elaborate criminal conspiracy involving the mysterious crime lord Keyser Soze.</desc>
+    <desc lang="en">A survivor recounts an elaborate criminal conspiracy involving the mysterious crime lord Keyser Söze.</desc>
   </programme>
   <programme start="20261210103000 +0800" stop="20261210123000 +0800" channel="401.astro">
     <title lang="en">Teenage Mutant Ninja Turtles II: the Secret of the Ooze</title>
@@ -44326,7 +43766,7 @@
   </programme>
   <programme start="20261210171500 +0800" stop="20261210191500 +0800" channel="401.astro">
     <title lang="en">The Usual Suspects</title>
-    <desc lang="en">A survivor recounts an elaborate criminal conspiracy involving the mysterious crime lord Keyser Soze.</desc>
+    <desc lang="en">A survivor recounts an elaborate criminal conspiracy involving the mysterious crime lord Keyser Söze.</desc>
   </programme>
   <programme start="20261210191500 +0800" stop="20261210210000 +0800" channel="401.astro">
     <title lang="en">The Scorpion King</title>
@@ -44362,7 +43802,7 @@
   </programme>
   <programme start="20261211110000 +0800" stop="20261211130000 +0800" channel="401.astro">
     <title lang="en">The Usual Suspects</title>
-    <desc lang="en">A survivor recounts an elaborate criminal conspiracy involving the mysterious crime lord Keyser Soze.</desc>
+    <desc lang="en">A survivor recounts an elaborate criminal conspiracy involving the mysterious crime lord Keyser Söze.</desc>
   </programme>
   <programme start="20261211130000 +0800" stop="20261211150000 +0800" channel="401.astro">
     <title lang="en">Ice Castles</title>
@@ -44443,14 +43883,6 @@
   <programme start="20261213054500 +0800" stop="20261213083000 +0800" channel="401.astro">
     <title lang="en">The Matrix Reloaded</title>
     <desc lang="en">Freedom fighters Neo,Trinity and Morpheus continue to lead the revolt against the Machine Army, unleashing their arsenal of extraordinary skills and weaponry against the systematic forces of repression.</desc>
-  </programme>
-  <programme start="20261206084500 +0800" stop="20261206103000 +0800" channel="404.astro">
-    <title lang="en">The Retaliators</title>
-    <desc lang="en">An upstanding pastor uncovers a dark and twisted underworld as he searches for answers surrounding his daughter&#x27;s brutal murder.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206120000 +0800" channel="404.astro">
-    <title lang="en">Rahsia</title>
-    <desc lang="en">Kisah sebuah keluarga yang berpindah ke sebuah banglo lama yang terletak di tepi laut. Kehidupan aman damai pada mulanya, namun selepas kematian anak perempuan mereka pelbagai gangguan aneh berlaku.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="404.astro">
     <title lang="en">Seram Selebriti</title>
@@ -44888,10 +44320,6 @@
     <title lang="en">Saka Nan Sepi</title>
     <desc lang="en">Selepas percutian berkhemah di dalam hutan, satu keluarga yang disfungsi mendapati pengembara ghaib yang bersama mereka merasuk ahli keluarga yang paling bongsu.</desc>
   </programme>
-  <programme start="20261206084700 +0800" stop="20261206101500 +0800" channel="411.astro">
-    <title lang="en">Z</title>
-    <desc lang="en">A family finds themselves terrorized by their eight-year-old son&#x27;s imaginary friend.</desc>
-  </programme>
   <programme start="20261206101500 +0800" stop="20261206122100 +0800" channel="411.astro">
     <title lang="en">John Wick: Chapter 2</title>
     <desc lang="en">After returning to the criminal underworld to repay a debt, John Wick discovers that a large bounty has been put on his life.</desc>
@@ -45319,18 +44747,6 @@
   <programme start="20261213041200 +0800" stop="20261213060000 +0800" channel="411.astro">
     <title lang="en">Plane</title>
     <desc lang="en">A pilot finds himself caught in a war zone after he&#x27;s forced to land his commercial aircraft during a terrible storm.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="412.astro">
-    <title lang="en">New Girl</title>
-    <desc lang="en">After a bad break-up, Jess, an offbeat young woman, moves into an apartment loft with three single men. Although they find her behavior very unusual, the men support her - most of the time.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="412.astro">
-    <title lang="en">Got to Get Out</title>
-    <desc lang="en">Follows contestants living together in a mansion for 10 days while they compete in physical and mental challenges.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206120000 +0800" channel="412.astro">
-    <title lang="en">Got to Get Out</title>
-    <desc lang="en">Follows contestants living together in a mansion for 10 days while they compete in physical and mental challenges.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206130000 +0800" channel="412.astro">
     <title lang="en">Got to Get Out</title>
@@ -45812,10 +45228,6 @@
     <title lang="en">Martha&#x27;s Vineyard Mysteries: A Beautiful Place To Die</title>
     <desc lang="en">A retired Boston PD detective and the acting medical examiner at Martha&#x27;s Vineyard work together to solve the murder of a mysterious young man.</desc>
   </programme>
-  <programme start="20261206091500 +0800" stop="20261206111000 +0800" channel="413.astro">
-    <title lang="en">Bleeding Steel</title>
-    <desc lang="en">A Special Forces Agent is assigned to protect a scientist and his creation from a sinister gang.</desc>
-  </programme>
   <programme start="20261206111000 +0800" stop="20261206125500 +0800" channel="413.astro">
     <title lang="en">Black Water: Abyss</title>
     <desc lang="en">Trapped in a flooded cave, a group of adventurers fighting for survival realise they have another thing to worry about: a pack of hungry crocodiles.</desc>
@@ -46292,10 +45704,6 @@
     <title lang="en">Black Water: Abyss</title>
     <desc lang="en">Trapped in a flooded cave, a group of adventurers fighting for survival realise they have another thing to worry about: a pack of hungry crocodiles.</desc>
   </programme>
-  <programme start="20261206080000 +0800" stop="20261206102000 +0800" channel="414.astro">
-    <title lang="en">Mulholland Dr.</title>
-    <desc lang="en">A hopeful actress in Los Angeles befriends an amnesiac woman, and as they search for her identity, reality and illusion blur in a dreamlike thriller about ambition, identity, and Hollywood&#x27;s dark side.</desc>
-  </programme>
   <programme start="20261206102000 +0800" stop="20261206123000 +0800" channel="414.astro">
     <title lang="en">The Hunger Games: Mockingjay Part 2</title>
     <desc lang="en">With the nation of Panem in a full scale war, Katniss confronts President Snow in the final showdown.</desc>
@@ -46663,10 +46071,6 @@
   <programme start="20261213034500 +0800" stop="20261213060000 +0800" channel="414.astro">
     <title lang="en">L.A. Confidential</title>
     <desc lang="en">Amidst corruption, murder and the glamour of famous movie stars, three police officer fight to uncover the truth of a brutal mass murder.</desc>
-  </programme>
-  <programme start="20261206081000 +0800" stop="20261206102500 +0800" channel="415.astro">
-    <title lang="en">Mulholland Dr.</title>
-    <desc lang="en">A hopeful actress in Los Angeles befriends an amnesiac woman, and as they search for her identity, reality and illusion blur in a dreamlike thriller about ambition, identity, and Hollywood&#x27;s dark side.</desc>
   </programme>
   <programme start="20261206102500 +0800" stop="20261206122500 +0800" channel="415.astro">
     <title lang="en">Gods of Egypt</title>
@@ -47276,10 +46680,6 @@
     <title lang="en">Twelve Monkeys</title>
     <desc lang="en">In &#x27;12 Monkeys&#x27;, Bruce Willis plays a time-traveling convict trying to prevent a deadly virus, while Brad Pitt shines as a manic asylum inmate.</desc>
   </programme>
-  <programme start="20261206080500 +0800" stop="20261206100500 +0800" channel="416.astro">
-    <title lang="en">Omniscient Reader: the Prophecy</title>
-    <desc lang="en">Dok-ja is the only reader of an obscure web novel for 10 years. Suddenly, the apocalyptic world of the novel becomes reality. He and the novel&#x27;s omnipotent hero strive to save the world.</desc>
-  </programme>
   <programme start="20261206100500 +0800" stop="20261206120500 +0800" channel="416.astro">
     <title lang="en">The Night Owl</title>
     <desc lang="en">A blind acupuncturist, who strangely, is able to see normally at night, happens to witness the death of the crown prince.</desc>
@@ -47627,30 +47027,6 @@
   <programme start="20261213040500 +0800" stop="20261213061500 +0800" channel="416.astro">
     <title lang="en">Best Friend</title>
     <desc lang="en">Dae-kwon is an NIS agent. He and his team disguise themselves as neighbors and surveil a politician under house arrest. They must find evidence to stop him from running for president.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="501.astro">
-    <title lang="en">Buletin Awani</title>
-    <desc lang="en">Laporan perkembangan berita dalam dan luar negara.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206100100 +0800" channel="501.astro">
-    <title lang="en">AWANI Ringkas</title>
-    <desc lang="en">Menyiarkan berita-berita dalam dan luar negara yang baru serta dilaporkan secara ringkas.</desc>
-  </programme>
-  <programme start="20261206100100 +0800" stop="20261206103000 +0800" channel="501.astro">
-    <title lang="en">(L) Buletin Awani</title>
-    <desc lang="en">Laporan perkembangan berita dalam dan luar negara.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="501.astro">
-    <title lang="en">Buletin Awani</title>
-    <desc lang="en">Laporan perkembangan berita dalam dan luar negara.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206113000 +0800" channel="501.astro">
-    <title lang="en">Agenda Awani</title>
-    <desc lang="en">Isu utama harian dan mingguan dikupas dengan mendalam oleh ahli panel.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206120000 +0800" channel="501.astro">
-    <title lang="en">AWANI Pagi</title>
-    <desc lang="en">Kupasan lebih mendalam beberapa tajuk berita utama</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206120100 +0800" channel="501.astro">
     <title lang="en">AWANI Ringkas</title>
@@ -49168,22 +48544,6 @@
     <title lang="en">Nadi Arena</title>
     <desc lang="en">Berita terkini dari dunia sukan tanahair dan antarabangsa.</desc>
   </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="502.astro">
-    <title lang="en">Darah Muda</title>
-    <desc lang="en">Srikandi Pantun, Pewaris Seni Budaya bersama Muhammad Syukri Khairul, Pemantun.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206110000 +0800" channel="502.astro">
-    <title lang="en">Ruang Bicara</title>
-    <desc lang="en">Bersama tetamu di studio mengupas topik semasa tanahair.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206113000 +0800" channel="502.astro">
-    <title lang="en">(L) Buletin Bernama</title>
-    <desc lang="en">Laporan terkini berita dari dalam dan luar negara.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206120000 +0800" channel="502.astro">
-    <title lang="en">ON E</title>
-    <desc lang="en">&#x27;ON e&#x27; memaparkan perkembangan industri hiburan merangkumi industri muzik, filem, teater dan drama tempatan serta luar negara.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="502.astro">
     <title lang="en">The Nation</title>
     <desc lang="en">A daily themed talk show providing information on current issues, medical and health, women, property, performing arts and culture.</desc>
@@ -50335,26 +49695,6 @@
   <programme start="20261213053000 +0800" stop="20261213060000 +0800" channel="502.astro">
     <title lang="en">Bernama News</title>
     <desc lang="en">English news reporting on current issues, community, crime, politics, sports, human interest, foreign business and economics as well as sports and entertainment.</desc>
-  </programme>
-  <programme start="20261206090300 +0800" stop="20261206100300 +0800" channel="503.astro">
-    <title lang="en">Big Story</title>
-    <desc lang="en">This documentary film program explores global events in a variety of filmic styles and featuring original, in-depth, thought-provoking storytelling.</desc>
-  </programme>
-  <programme start="20261206100300 +0800" stop="20261206103300 +0800" channel="503.astro">
-    <title lang="en">The World Today</title>
-    <desc lang="en">Catch up live coverage, in-depth reporting, expert analysis and sustained coverage as The World Today keeps viewers up-to-date with all the world&#x27;s top stories as they happen.</desc>
-  </programme>
-  <programme start="20261206103300 +0800" stop="20261206110300 +0800" channel="503.astro">
-    <title lang="en">Inheritors</title>
-    <desc lang="en">Hosted by long-term expatriates in China with a unique understanding of the country&#x27;s culture, the show introduces people who are dedicating their lives to its legacy, protection and future.</desc>
-  </programme>
-  <programme start="20261206110300 +0800" stop="20261206111800 +0800" channel="503.astro">
-    <title lang="en">The World Today</title>
-    <desc lang="en">Catch up live coverage, in-depth reporting, expert analysis and sustained coverage as The World Today keeps viewers up-to-date with all the world&#x27;s top stories as they happen.</desc>
-  </programme>
-  <programme start="20261206111800 +0800" stop="20261206113300 +0800" channel="503.astro">
-    <title lang="en">Sports Scene</title>
-    <desc lang="en">Sports Scene examines the changes in China&#x27;s domestic leagues, as the country undergoes an incredible economic transformation. Also, go behind the scenes and get closer to the top athletes in China.</desc>
   </programme>
   <programme start="20261206113300 +0800" stop="20261206120300 +0800" channel="503.astro">
     <title lang="en">Leaders Talk</title>
@@ -51568,26 +50908,6 @@
     <title lang="en">Leaders Talk</title>
     <desc lang="en">This show covers hot-button geopolitical and economic issues, as well as trends in culture, education, technology and lifestyle. It aims to connect people and societies across the world.</desc>
   </programme>
-  <programme start="20261206080000 +0800" stop="20261206100000 +0800" channel="505.astro">
-    <title lang="en">Selamat Pagi Malaysia</title>
-    <desc lang="en">Memaparkan isu semasa, sains, teknologi, perundangan, kerohanian, inisiatif kerajaan, kemasyarakatan, seni, desa serta aktiviti jabatan, kementerian, negeri dan NGO.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206103000 +0800" channel="505.astro">
-    <title lang="en">Melentur Buluh</title>
-    <desc lang="en">Bersama pengacara, Nadzmi Adhwa menemu ramah bakat-bakat muda industri bersama pakar.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206104500 +0800" channel="505.astro">
-    <title lang="en">I-Kadazan</title>
-    <desc lang="en">Memaparkan perkembangan berita dalam bahasa etnik Kadazan.</desc>
-  </programme>
-  <programme start="20261206104500 +0800" stop="20261206110000 +0800" channel="505.astro">
-    <title lang="en">I-Iban</title>
-    <desc lang="en">Memaparkan perkembangan berita di Sarawak dalam bahasa etnik Iban.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206120000 +0800" channel="505.astro">
-    <title lang="en">Fresh Brew</title>
-    <desc lang="en">A talk show about hobbies, interests and activities that highlighting figures and icons who are successful in the fields they are interested in outside of their respective duties.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="505.astro">
     <title lang="en">Berita Mandarin</title>
     <desc lang="en">Memaparkan perkembangan berita dalam dan luar negara berbahasa Mandarin.</desc>
@@ -52728,22 +52048,6 @@
     <title lang="en">Etnisiti</title>
     <desc lang="en">Membawa kita melihat pelbagai budaya dan kaum yang ada di Malaysia dan mempelajari keunikan kawasan yang dilawati.</desc>
   </programme>
-  <programme start="20261206090200 +0800" stop="20261206100200 +0800" channel="511.astro">
-    <title lang="en">CNN Heroes: an All-Star Tribute</title>
-    <desc lang="en">CNN Heroes All-Star Tribute honors everyday people who are making extraordinary contributions to help improve the lives of others.</desc>
-  </programme>
-  <programme start="20261206100200 +0800" stop="20261206103200 +0800" channel="511.astro">
-    <title lang="en">World Sport</title>
-    <desc lang="en">Daily sports show features major stories and issues making news in the world of sports.</desc>
-  </programme>
-  <programme start="20261206103200 +0800" stop="20261206110200 +0800" channel="511.astro">
-    <title lang="en">Africa Inc.</title>
-    <desc lang="en">Showcasing how African businesses compete and thrive on the global stage.</desc>
-  </programme>
-  <programme start="20261206110200 +0800" stop="20261206113200 +0800" channel="511.astro">
-    <title lang="en">Inside Africa</title>
-    <desc lang="en">Inside Africa takes its viewers on a journey across Africa, exploring the true diversity and depth of different cultures, countries and regions.</desc>
-  </programme>
   <programme start="20261206113200 +0800" stop="20261206120200 +0800" channel="511.astro">
     <title lang="en">African Voices</title>
     <desc lang="en">Shining a spotlight on Africa&#x27;s most influential and inspiring talents through in-depth, authentic conversations. Hosted by Larry Madowo.</desc>
@@ -53595,22 +52899,6 @@
   <programme start="20261213050200 +0800" stop="20261213060200 +0800" channel="511.astro">
     <title lang="en">CNN Newsroom Saturday</title>
     <desc lang="en">The latest news and information from around the world.</desc>
-  </programme>
-  <programme start="20261206093200 +0800" stop="20261206100200 +0800" channel="512.astro">
-    <title lang="en">Scams &amp; Scandals: The Lies That Killed Katie</title>
-    <desc lang="en">The nation heard about Katie Kenyon&#x27;s murder. Now, for the first time, her family reveal what was happening long before the crime, exposing an abuse hidden in plain sight.</desc>
-  </programme>
-  <programme start="20261206100200 +0800" stop="20261206103200 +0800" channel="512.astro">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-  </programme>
-  <programme start="20261206103200 +0800" stop="20261206110200 +0800" channel="512.astro">
-    <title lang="en">AI Decoded</title>
-    <desc lang="en">As classrooms embrace artificial intelligence, a bigger question emerges: are we preparing young people for the future, or teaching them to rely on machines to think for them?</desc>
-  </programme>
-  <programme start="20261206110200 +0800" stop="20261206113200 +0800" channel="512.astro">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
   </programme>
   <programme start="20261206113200 +0800" stop="20261206120200 +0800" channel="512.astro">
     <title lang="en">Global Eye: Ukraine: Finding My Family</title>
@@ -55036,18 +54324,6 @@
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
   </programme>
-  <programme start="20261206090200 +0800" stop="20261206100200 +0800" channel="513.astro">
-    <title lang="en">Al Jazeera World</title>
-    <desc lang="en">Survivors of the wars in Lebanon and Iraq find creative ways of dealing with their personal trauma through drama, art and the courage to express themselves.</desc>
-  </programme>
-  <programme start="20261206100200 +0800" stop="20261206110200 +0800" channel="513.astro">
-    <title lang="en">Newshour</title>
-    <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
-  </programme>
-  <programme start="20261206110200 +0800" stop="20261206113200 +0800" channel="513.astro">
-    <title lang="en">News</title>
-    <desc lang="en">Up-to-date news and analysis from around the world.</desc>
-  </programme>
   <programme start="20261206113200 +0800" stop="20261206120200 +0800" channel="513.astro">
     <title lang="en">UpFront</title>
     <desc lang="en">Marc Lamont Hill discusses the impact of the Iran war on Iranian society and the wider region with Iranian-American scholar Hamid Dabashi.</desc>
@@ -56044,18 +55320,6 @@
     <title lang="en">Newshour</title>
     <desc lang="en">Up-to-date news and analysis from around the world.</desc>
   </programme>
-  <programme start="20261206093200 +0800" stop="20261206100400 +0800" channel="515.astro">
-    <title lang="en">Talking Point</title>
-    <desc lang="en">With a fresh approach to tackling the issues of the day, Talking Point investigates a current issue or event, offering different perspectives to local stories and reveals how it all affects you.</desc>
-  </programme>
-  <programme start="20261206100400 +0800" stop="20261206110200 +0800" channel="515.astro">
-    <title lang="en">Breakthroughs</title>
-    <desc lang="en">With exclusive access to next-generation maritime infrastructure from Rotterdam to Singapore, Race for Green Seas reveals the science and engineering steering global shipping towards a cleaner future.</desc>
-  </programme>
-  <programme start="20261206110200 +0800" stop="20261206113200 +0800" channel="515.astro">
-    <title lang="en">Asia Now</title>
-    <desc lang="en">(Live) Non-stop breaking stories, expert analysis and extensive news coverage every hour.</desc>
-  </programme>
   <programme start="20261206113200 +0800" stop="20261206120200 +0800" channel="515.astro">
     <title lang="en">Money Mind</title>
     <desc lang="en">Money Mind is a weekly magazine programme centering on personal finance. Every week, the programme offers tips on how to grow, save and spend your money wisely.</desc>
@@ -56739,18 +56003,6 @@
   <programme start="20261213050200 +0800" stop="20261213060200 +0800" channel="515.astro">
     <title lang="en">Undercover Asia S13: Big Cats, Small Cages</title>
     <desc lang="en">CNA&#x27;s award-winning investigative series Undercover Asia returns to expose hard truths across the region, uncovering the struggles of the disenfranchised and displaced.</desc>
-  </programme>
-  <programme start="20261206093200 +0800" stop="20261206100200 +0800" channel="516.astro">
-    <title lang="en">CNBC Meets</title>
-    <desc lang="en">Chef, restauranteur and TV star Gordon Ramsay welcomes Tania Bryer to his newest Michelin-starred location and reflects on the setbacks and successes that have shaped his career.</desc>
-  </programme>
-  <programme start="20261206100200 +0800" stop="20261206103200 +0800" channel="516.astro">
-    <title lang="en">The Tech Download</title>
-    <desc lang="en">Xpeng President Brian Gu discusses the company&#x27;s global expansion into AI, robotaxis and humanoid robots, predicting driverless taxis could scale within three to five years.</desc>
-  </programme>
-  <programme start="20261206103200 +0800" stop="20261206110200 +0800" channel="516.astro">
-    <title lang="en">Leaders Playbook</title>
-    <desc lang="en">Go inside Uber as CEO Dara Khosrowshahi tells Julia Boorstin how he&#x27;s tackled challenges, driven change, and strengthened the world&#x27;s top ridesharing platform through his leadership strategies.</desc>
   </programme>
   <programme start="20261206110200 +0800" stop="20261206120200 +0800" channel="516.astro">
     <title lang="en">American Greed</title>
@@ -57756,18 +57008,6 @@
     <title lang="en">American Greed</title>
     <desc lang="en">Brothers John and Dan Sullivan conned Chicago homeowners through remodeling scams, while Joseph Greenblatt tricked Florida retirees into investing in New York properties he didn&#x27;t own.</desc>
   </programme>
-  <programme start="20261206093300 +0800" stop="20261206100300 +0800" channel="517.astro">
-    <title lang="en">The Best of 2026 Bloomberg New Economy Forum</title>
-    <desc lang="en">A recap of the 2026 Bloomberg New Economy Forum, held in New Delhi in October 2026, featuring interviews with global leaders in business and government. Hosted by Erik Schatzker.</desc>
-  </programme>
-  <programme start="20261206100300 +0800" stop="20261206103300 +0800" channel="517.astro">
-    <title lang="en">Bloomberg Originals</title>
-    <desc lang="en">Exploring every angle of climate change, technology, finance, sports and beyond, Bloomberg Originals is business as you&#x27;ve never seen it.</desc>
-  </programme>
-  <programme start="20261206103300 +0800" stop="20261206110300 +0800" channel="517.astro">
-    <title lang="en">How Larry Ellison Built His Empire</title>
-    <desc lang="en">Expanding from database software into AI and media, Larry Ellison is placing his biggest bets yet. Bloomberg Originals explores what drives the 82-year-old tech billionaire.</desc>
-  </programme>
   <programme start="20261206110300 +0800" stop="20261206120300 +0800" channel="517.astro">
     <title lang="en">Post Credits</title>
     <desc lang="en">Ian Schafer sits down with McPherson to trace his path from the MLB Fan Cave and MTV to Jomboy Media and New York sports radio.</desc>
@@ -58352,22 +57592,6 @@
     <title lang="en">The Circuit</title>
     <desc lang="en">A fast-paced, dynamic series that lives at the intersection of culture, tech, entertainment, and business. Hosted by high-profile journalist Emily Chang.</desc>
   </programme>
-  <programme start="20261206093200 +0800" stop="20261206100200 +0800" channel="518.astro">
-    <title lang="en">The World This Week</title>
-    <desc lang="en">Girish Sawlani presents the week&#x27;s best international stories from an Australian perspective, as seen by ABC News reporters posted in Europe, North America, the Middle East and the Pacific.</desc>
-  </programme>
-  <programme start="20261206100200 +0800" stop="20261206103200 +0800" channel="518.astro">
-    <title lang="en">Eat the Invaders</title>
-    <desc lang="en">Tony Armstrong visits a remote cattle station in WA to learn the harsh reality of camels and their impact on the environment, prompting the question why more Australians aren&#x27;t eating camel meat.</desc>
-  </programme>
-  <programme start="20261206103200 +0800" stop="20261206113200 +0800" channel="518.astro">
-    <title lang="en">The Great Australian Bee Challenge</title>
-    <desc lang="en">In the first of two programs, host Paul West challenges four families to successfully keep a honeybee hive, bringing these everyday Australians up close to the latest science about bee brains.</desc>
-  </programme>
-  <programme start="20261206113200 +0800" stop="20261206114200 +0800" channel="518.astro">
-    <title lang="en">Common Cause</title>
-    <desc lang="en">Pasil&#x27;s fisherfolk have spent years defending their mangroves which shield the coast and sustain their catch. Now, with an Australian volunteer, they&#x27;re inviting the world in, hoping eco-tourism can secure their future.</desc>
-  </programme>
   <programme start="20261206114200 +0800" stop="20261206123200 +0800" channel="518.astro">
     <title lang="en">The Matter of Facts</title>
     <desc lang="en">Are you being fooled by disinformation? Hamish Macdonald examines that question as he meets with a range of participants, tech experts, nerds and disruptors to discover what&#x27;s happening to our brains.</desc>
@@ -58376,87 +57600,99 @@
     <title lang="en">The State of Man</title>
     <desc lang="en">Marc Fennell investigates what it means to be a man today, where the manosphere is reshaping views on masculinity.</desc>
   </programme>
-  <programme start="20261206132200 +0800" stop="20261206135200 +0800" channel="518.astro">
+  <programme start="20261206132200 +0800" stop="20261206135400 +0800" channel="518.astro">
     <title lang="en">I Was Actually There</title>
     <desc lang="en">A demonstration against indefinite mandatory detention at Woomera detention centre attracted more than a thousand concerned citizens from all over the country. But the protest took an unexpected turn.</desc>
   </programme>
-  <programme start="20261206135200 +0800" stop="20261206144200 +0800" channel="518.astro">
+  <programme start="20261206135400 +0800" stop="20261206144100 +0800" channel="518.astro">
     <title lang="en">Great Australian Walks</title>
     <desc lang="en">Julia Zemiro walks the Cape to Cape track, which goes from Margaret River to the Boranup State Forest. There, she embraces the rich biodiversity and wilderness of the coastline.</desc>
   </programme>
-  <programme start="20261206144200 +0800" stop="20261206150700 +0800" channel="518.astro">
+  <programme start="20261206144100 +0800" stop="20261206151000 +0800" channel="518.astro">
     <title lang="en">Good Tucker</title>
     <desc lang="en">Suren and Matt head to Australia&#x27;s first drive thru kebab shop, Mustafas.</desc>
   </programme>
-  <programme start="20261206150700 +0800" stop="20261206160200 +0800" channel="518.astro">
+  <programme start="20261206151000 +0800" stop="20261206160200 +0800" channel="518.astro">
     <title lang="en">Recipe of the Year</title>
     <desc lang="en">With the competition now entering the home stretch, our eight remaining home cooks return to the barn for a challenge that&#x27;s all about creativity on a budget.</desc>
   </programme>
-  <programme start="20261206160200 +0800" stop="20261206163200 +0800" channel="518.astro">
+  <programme start="20261206160200 +0800" stop="20261206163300 +0800" channel="518.astro">
     <title lang="en">ABC National News</title>
     <desc lang="en">There&#x27;s never been a more important time for transparency and trust. ABC News brings you the day&#x27;s top stories and latest news, with more reporters to tell you what&#x27;s going on and why it matters.</desc>
   </programme>
-  <programme start="20261206163200 +0800" stop="20261206170200 +0800" channel="518.astro">
+  <programme start="20261206163300 +0800" stop="20261206170300 +0800" channel="518.astro">
     <title lang="en">Stuff the British Stole</title>
     <desc lang="en">In 2022, a tattered black doll was sent from Britain to the First Nations people of lutruwita/Tasmania, carrying with it a devastating story of a stolen child.</desc>
   </programme>
-  <programme start="20261206170200 +0800" stop="20261206173200 +0800" channel="518.astro">
+  <programme start="20261206170300 +0800" stop="20261206173200 +0800" channel="518.astro">
     <title lang="en">Our Medicine</title>
     <desc lang="en">Dr. Monty Chugg manages a fast-paced night in emergency; Keisha has a GP practical exam; paramedic George and cadet Rob escort a patient back to hospital.</desc>
   </programme>
-  <programme start="20261206173200 +0800" stop="20261206182200 +0800" channel="518.astro">
+  <programme start="20261206173200 +0800" stop="20261206182100 +0800" channel="518.astro">
     <title lang="en">The State of Man</title>
     <desc lang="en">Marc Fennell investigates what it means to be a man today, where the manosphere is reshaping views on masculinity.</desc>
   </programme>
-  <programme start="20261206182200 +0800" stop="20261206185200 +0800" channel="518.astro">
+  <programme start="20261206182100 +0800" stop="20261206185300 +0800" channel="518.astro">
     <title lang="en">I Was Actually There</title>
     <desc lang="en">A demonstration against indefinite mandatory detention at Woomera detention centre attracted more than a thousand concerned citizens from all over the country. But the protest took an unexpected turn.</desc>
   </programme>
-  <programme start="20261206185200 +0800" stop="20261206195700 +0800" channel="518.astro">
+  <programme start="20261206185300 +0800" stop="20261206194400 +0800" channel="518.astro">
     <title lang="en">The Matter of Facts</title>
     <desc lang="en">Are you being fooled by disinformation? Hamish Macdonald examines that question as he meets with a range of participants, tech experts, nerds and disruptors to discover what&#x27;s happening to our brains.</desc>
   </programme>
-  <programme start="20261206195700 +0800" stop="20261206202700 +0800" channel="518.astro">
+  <programme start="20261206194400 +0800" stop="20261206195200 +0800" channel="518.astro">
+    <title lang="en">Common Cause</title>
+    <desc lang="en">Pasil&#x27;s fisherfolk have spent years defending their mangroves which shield the coast and sustain their catch. Now, with an Australian volunteer, they&#x27;re inviting the world in, hoping eco-tourism can secure their future.</desc>
+  </programme>
+  <programme start="20261206195200 +0800" stop="20261206202200 +0800" channel="518.astro">
     <title lang="en">Good Tucker</title>
     <desc lang="en">Suren and Matt head to Australia&#x27;s first drive thru kebab shop, Mustafas.</desc>
   </programme>
-  <programme start="20261206202700 +0800" stop="20261206211700 +0800" channel="518.astro">
+  <programme start="20261206202200 +0800" stop="20261206211400 +0800" channel="518.astro">
     <title lang="en">Recipe of the Year</title>
     <desc lang="en">With the competition now entering the home stretch, our eight remaining home cooks return to the barn for a challenge that&#x27;s all about creativity on a budget.</desc>
   </programme>
-  <programme start="20261206211700 +0800" stop="20261206213200 +0800" channel="518.astro">
+  <programme start="20261206211400 +0800" stop="20261206213000 +0800" channel="518.astro">
     <title lang="en">ABC News Overnight</title>
     <desc lang="en">The final word on the day&#x27;s top stories, with the latest news and updated information from Australia&#x27;s most trusted source of independent news.</desc>
   </programme>
-  <programme start="20261206213200 +0800" stop="20261206220200 +0800" channel="518.astro">
+  <programme start="20261206213000 +0800" stop="20261206213300 +0800" channel="518.astro">
+    <title lang="en">A Pacific Christmas</title>
+    <desc lang="en">The Pasefika Vitoria Choir perform traditional and island-inspired Christmas songs, creating a heartfelt celebration of faith, family and the festive spirit of the Pacific.</desc>
+  </programme>
+  <programme start="20261206213300 +0800" stop="20261206220300 +0800" channel="518.astro">
     <title lang="en">Stuff the British Stole</title>
     <desc lang="en">In 2022, a tattered black doll was sent from Britain to the First Nations people of lutruwita/Tasmania, carrying with it a devastating story of a stolen child.</desc>
   </programme>
-  <programme start="20261206220200 +0800" stop="20261206223700 +0800" channel="518.astro">
+  <programme start="20261206220300 +0800" stop="20261206223100 +0800" channel="518.astro">
     <title lang="en">Our Medicine</title>
     <desc lang="en">Dr. Monty Chugg manages a fast-paced night in emergency; Keisha has a GP practical exam; paramedic George and cadet Rob escort a patient back to hospital.</desc>
   </programme>
-  <programme start="20261206223700 +0800" stop="20261206232700 +0800" channel="518.astro">
+  <programme start="20261206223100 +0800" stop="20261206223600 +0800" channel="518.astro">
+    <title lang="en">A Pacific Christmas</title>
+    <desc lang="en">The Pasefika Vitoria Choir perform traditional and island-inspired Christmas songs, creating a heartfelt celebration of faith, family and the festive spirit of the Pacific.</desc>
+  </programme>
+  <programme start="20261206223600 +0800" stop="20261206232500 +0800" channel="518.astro">
     <title lang="en">The State of Man</title>
     <desc lang="en">Marc Fennell investigates what it means to be a man today, where the manosphere is reshaping views on masculinity.</desc>
   </programme>
-  <programme start="20261206232700 +0800" stop="20261206235700 +0800" channel="518.astro">
+  <programme start="20261206232500 +0800" stop="20261206235600 +0800" channel="518.astro">
     <title lang="en">I Was Actually There</title>
     <desc lang="en">A demonstration against indefinite mandatory detention at Woomera detention centre attracted more than a thousand concerned citizens from all over the country. But the protest took an unexpected turn.</desc>
   </programme>
-  <programme start="20261206235700 +0800" stop="20261207004700 +0800" channel="518.astro">
+  <programme start="20261206235600 +0800" stop="20261207004500 +0800" channel="518.astro">
     <title lang="en">The Matter of Facts</title>
     <desc lang="en">Are you being fooled by disinformation? Hamish Macdonald examines that question as he meets with a range of participants, tech experts, nerds and disruptors to discover what&#x27;s happening to our brains.</desc>
   </programme>
-  <programme start="20261207004700 +0800" stop="20261207013200 +0800" channel="518.astro">
+  <programme start="20261207004500 +0800" stop="20261207013200 +0800" channel="518.astro">
     <title lang="en">Great Australian Walks</title>
     <desc lang="en">Julia Zemiro walks the Cape to Cape track, which goes from Margaret River to the Boranup State Forest. There, she embraces the rich biodiversity and wilderness of the coastline.</desc>
   </programme>
-  <programme start="20261207013200 +0800" stop="20261207023200 +0800" channel="518.astro">
+  <programme start="20261207013200 +0800" stop="20261207023100 +0800" channel="518.astro">
     <title lang="en">Insiders</title>
     <desc lang="en">David Speers presents Australia&#x27;s must-watch political program with a panel of leading political analysts and commentators.</desc>
   </programme>
-  <programme start="20261207023200 +0800" stop="20261207030200 +0800" channel="518.astro">
+  <programme start="20261207023100 +0800" stop="20261207030200 +0800" channel="518.astro">
     <title lang="en">Play on</title>
     <desc lang="en">Connor O&#x27;Leary, a Cronulla surfer who now surfs for Japan. And Gronya Somerville, a badminton player exploring her ties to Chinese aristocracy.</desc>
   </programme>
@@ -59207,30 +58443,6 @@
   <programme start="20261213050200 +0800" stop="20261213060200 +0800" channel="518.astro">
     <title lang="en">Weekend Breakfast</title>
     <desc lang="en">All the news you need to start your day. Fauziah Ibrahim and Johanna Nicholson bring you the latest news, interviews, politics, culture, weather and global affairs. Plus sport with Daniela Intili.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="521.astro">
-    <title lang="en">Euromaxx</title>
-    <desc lang="en">Europe in all its facets: the countries and cultures, the everyday and the exceptional, the gossip and the glamour.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206101500 +0800" channel="521.astro">
-    <title lang="en">Sports Life</title>
-    <desc lang="en">Football has become a big business where it&#x27;s all about winning titles, and at the end of the day, making cash. Sports Life investigates the clubs that strive to be about more than just football.</desc>
-  </programme>
-  <programme start="20261206101500 +0800" stop="20261206110000 +0800" channel="521.astro">
-    <title lang="en">DocFilm</title>
-    <desc lang="en">Our skin connects us to the world while protecting us. It is a biotope, an object of desire and the source of our scent. How can we keep it healthy and help it heal?</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206111500 +0800" channel="521.astro">
-    <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News provides in-depth, international, and European-focused journalism, covering politics, business, society, and culture with a 24/7, multi-lingual approach.</desc>
-  </programme>
-  <programme start="20261206111500 +0800" stop="20261206113000 +0800" channel="521.astro">
-    <title lang="en">Reporter</title>
-    <desc lang="en">Poland Swings Back to the Right - Fears, Worries and Polarization</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206120000 +0800" channel="521.astro">
-    <title lang="en">DocFilm</title>
-    <desc lang="en">Germany&#x27;s Lech - once a wild Alpine river - now sometimes little more than a trickle. Water diversion for power generation and climate change is taking its toll.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="521.astro">
     <title lang="en">DW News</title>
@@ -60735,42 +59947,6 @@
   <programme start="20261213053000 +0800" stop="20261213060000 +0800" channel="521.astro">
     <title lang="en">DW News</title>
     <desc lang="en">News, information and analysis of German and European topics.</desc>
-  </programme>
-  <programme start="20261206094500 +0800" stop="20261206100000 +0800" channel="522.astro">
-    <title lang="en">Across Africa</title>
-    <desc lang="en">A week of political and social events across the African continent : exclusive reports, and analysis.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206101500 +0800" channel="522.astro">
-    <title lang="en">News</title>
-    <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme start="20261206101500 +0800" stop="20261206103000 +0800" channel="522.astro">
-    <title lang="en">People and Profit</title>
-    <desc lang="en">The business show that goes beyond the numbers and the corporate jargon! Stephen Carroll breaks down major business stories and looks at how they affect our lives.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206104500 +0800" channel="522.astro">
-    <title lang="en">News</title>
-    <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme start="20261206104500 +0800" stop="20261206110000 +0800" channel="522.astro">
-    <title lang="en">The 51 Percent</title>
-    <desc lang="en">The 51%&#x27; is a programme about women reshaping our world. The weekly magazine brings you stories from across the world about women who are challenging the way we think.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206111500 +0800" channel="522.astro">
-    <title lang="en">News</title>
-    <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme start="20261206111500 +0800" stop="20261206113000 +0800" channel="522.astro">
-    <title lang="en">Reporters</title>
-    <desc lang="en">International in-depth reports from the France 24 teams and our senior reporters around the world.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206114500 +0800" channel="522.astro">
-    <title lang="en">News</title>
-    <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme start="20261206114500 +0800" stop="20261206120000 +0800" channel="522.astro">
-    <title lang="en">A Week in France</title>
-    <desc lang="en">Politics, economy, society - all the essential news from France, as seen by the France 24 teams</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206121500 +0800" channel="522.astro">
     <title lang="en">News</title>
@@ -63396,18 +62572,6 @@
     <title lang="en">The Reporter&#x27;s Week</title>
     <desc lang="en">From the 4 corners of the world, the week&#x27;s news as seen by France 24 reporters</desc>
   </programme>
-  <programme start="20261206091000 +0800" stop="20261206100500 +0800" channel="550.astro">
-    <title lang="en">Wild Birds of Australia</title>
-    <desc lang="en">Australia&#x27;s birds of prey are some of the region&#x27;s fiercest predators. These highly specialised killers are powerful, resourceful and striking; they use some impressive weapons to survive.</desc>
-  </programme>
-  <programme start="20261206100500 +0800" stop="20261206110000 +0800" channel="550.astro">
-    <title lang="en">Wild Birds of Australia</title>
-    <desc lang="en">Successful breeding is critical to the survival of any bird species, and in this episode we meet four species of birds which go to exceptional lengths to find mates and raise their young.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206115000 +0800" channel="550.astro">
-    <title lang="en">Baboons: Rules of the Troop</title>
-    <desc lang="en">Follow four families of four different species - the resourceful Beach Troop, the warlike Desert Troop, the disciplined River Troop, and the peaceful Mountain Band.</desc>
-  </programme>
   <programme start="20261206115000 +0800" stop="20261206124000 +0800" channel="550.astro">
     <title lang="en">How the Wild Things Sleep</title>
     <desc lang="en">Tap into one of the least understood areas of animal science: sleep.</desc>
@@ -64135,18 +63299,6 @@
   <programme start="20261213050500 +0800" stop="20261213060000 +0800" channel="550.astro">
     <title lang="en">Supersenses</title>
     <desc lang="en">Dive into a dazzling world beyond human perception, where animals use their super senses to detect light we can&#x27;t see, sound we can&#x27;t hear and even stranger forces we can&#x27;t begin to detect.</desc>
-  </programme>
-  <programme start="20261206093300 +0800" stop="20261206095800 +0800" channel="552.astro">
-    <title lang="en">The Answer Is Earth</title>
-    <desc lang="en">Zhang Linghe visits offshore wind farms and factories, revealing how intelligent maintenance and precision manufacturing enable the affordability of China&#x27;s wind power.</desc>
-  </programme>
-  <programme start="20261206095800 +0800" stop="20261206102300 +0800" channel="552.astro">
-    <title lang="en">Beauty and the Feast</title>
-    <desc lang="en">Take a look at the curious world of social eating also known as Mukbang, where everyday people earn a large online following by eating in front of a camera.</desc>
-  </programme>
-  <programme start="20261206102300 +0800" stop="20261206111300 +0800" channel="552.astro">
-    <title lang="en">Expedition X</title>
-    <desc lang="en">The team continues to explore the legend of Robin Hood, following reports of hostile ghosts in a medieval prison and pagan rituals in Sherwood Forest.</desc>
   </programme>
   <programme start="20261206111300 +0800" stop="20261206120300 +0800" channel="552.astro">
     <title lang="en">Gold Rush</title>
@@ -64935,22 +64087,6 @@
   <programme start="20261213051300 +0800" stop="20261213060300 +0800" channel="552.astro">
     <title lang="en">Gold Rush (Specials)</title>
     <desc lang="en">The future of Tony Beets&#x27; dynasty hangs in the balance as the kids jockey for position to see who will take over the family business.</desc>
-  </programme>
-  <programme start="20261206092500 +0800" stop="20261206101500 +0800" channel="553.astro">
-    <title lang="en">Expedition Borderlands with Levison Wood and Ash Bhardwaj</title>
-    <desc lang="en">Lev and Ash visit the region of Ladakh in northern India. They explore the culture of the Balti people and test their horse-riding skills.</desc>
-  </programme>
-  <programme start="20261206101500 +0800" stop="20261206110500 +0800" channel="553.astro">
-    <title lang="en">Do Big Things: Let&#x27;s Go Kayaking</title>
-    <desc lang="en">Seven artists are split into two teams and subjected to training exercises, tests and challenges in various wave conditions.</desc>
-  </programme>
-  <programme start="20261206110500 +0800" stop="20261206113000 +0800" channel="553.astro">
-    <title lang="en">The New Locals</title>
-    <desc lang="en">In Koh Lanta, Thailand, a growing Swedish community has transformed a laid-back island into a second home.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206115500 +0800" channel="553.astro">
-    <title lang="en">The New Locals</title>
-    <desc lang="en">The history of South Koreans migrating into Malaysia dates back to the 1960s.</desc>
   </programme>
   <programme start="20261206115500 +0800" stop="20261206124500 +0800" channel="553.astro">
     <title lang="en">Unusual Weddings</title>
@@ -65832,18 +64968,6 @@
     <title lang="en">Next Stop</title>
     <desc lang="en">The documentary series offers a quick plunge into different cities and regions around the world.</desc>
   </programme>
-  <programme start="20261206091000 +0800" stop="20261206100500 +0800" channel="554.astro">
-    <title lang="en">Joanna Lumley&#x27;s Britain</title>
-    <desc lang="en">After a lifetime of travels that have taken her across the globe, Joanna Lumley is making her most personal journey yet, travelling from Essex to Whitby.</desc>
-  </programme>
-  <programme start="20261206100500 +0800" stop="20261206110000 +0800" channel="554.astro">
-    <title lang="en">Planet Earth III</title>
-    <desc lang="en">Discover the extraordinary ways in which wildlife survives in a rapidly changing human world. From cobras hunting in houses to macaques stealing mobile phones to barter with.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206115000 +0800" channel="554.astro">
-    <title lang="en">South Korea With Alexander Armstrong</title>
-    <desc lang="en">Alexander visits the awesome Gyeonbokgung Palace, picks something up at the vast Yangnyeongsi herbal market, and even takes a look at the lucrative culture of fortune-telling.</desc>
-  </programme>
   <programme start="20261206115000 +0800" stop="20261206125000 +0800" channel="554.astro">
     <title lang="en">Race Across the World</title>
     <desc lang="en">The five teams bid farewell to Europe and head into Asia, racing toward the remote riverside town of Halfeti, where the last to arrive will be eliminated from the competition.</desc>
@@ -66592,18 +65716,6 @@
     <title lang="en">Inside the Factory</title>
     <desc lang="en">Paddy McGuinness visits a factory in Wales that makes more than four billion biscuits a year.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206100000 +0800" channel="555.astro">
-    <title lang="en">The UnXplained With William Shatner</title>
-    <desc lang="en">History holds chilling accounts of demonic possession, cursed homes, battlefield apparitions, and ancient pacts with the Devil, revealing supernatural forces said to work against humanity.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206105500 +0800" channel="555.astro">
-    <title lang="en">History&#x27;s Greatest Machines With Dolph Lundgren</title>
-    <desc lang="en">Every so often, ideas and inventions-not weapons and wars-reshape a new world order, showing how innovation can change the course of history.</desc>
-  </programme>
-  <programme start="20261206105500 +0800" stop="20261206115000 +0800" channel="555.astro">
-    <title lang="en">History&#x27;s Greatest Warriors</title>
-    <desc lang="en">In 14th- and 15th-century central Mexico, an Aztec warrior wields obsidian blades with deadly efficiency, expanding his empire through relentless warfare.</desc>
-  </programme>
   <programme start="20261206115000 +0800" stop="20261206124500 +0800" channel="555.astro">
     <title lang="en">Mountain Men</title>
     <desc lang="en">Chance and Soraya slaughter a ram for meat for their growing family, while Lauro starts this year&#x27;s Iditarod preparation with a fall training run for his team.</desc>
@@ -67323,14 +66435,6 @@
   <programme start="20261213052000 +0800" stop="20261213061500 +0800" channel="555.astro">
     <title lang="en">All Things Durian</title>
     <desc lang="en">Durian season is an annual celebration in Southeast Asia, from surprising kampung types to glamorous clones and mysterious wild species - nothing beats durian.</desc>
-  </programme>
-  <programme start="20261206091000 +0800" stop="20261206101000 +0800" channel="556.astro">
-    <title lang="en">The Pulse of Modernization</title>
-    <desc lang="en">&#x27;The Pulse of Modernization&#x27; is a CGTN documentary series exploring how individuals and companies across China are driving innovation to achieve modernization.</desc>
-  </programme>
-  <programme start="20261206101000 +0800" stop="20261206111000 +0800" channel="556.astro">
-    <title lang="en">The Northeast / Dreams and Hopes</title>
-    <desc lang="en">Documentaries in this slot are rebroadcasts of our most-viewed and most popular stories of the season. They feature important social, economic, environmental affecting lives nationwide.</desc>
   </programme>
   <programme start="20261206111000 +0800" stop="20261206121000 +0800" channel="556.astro">
     <title lang="en">The Northeast / Dreams and Hopes</title>
@@ -68271,42 +67375,6 @@
   <programme start="20261213051000 +0800" stop="20261213061000 +0800" channel="556.astro">
     <title lang="en">The Unsung Ally</title>
     <desc lang="en">Prestige Chinese documentary production, tackling serious subjects with the best cinematography, editing, and all round production values with a unique Chinese perspective.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="603.astro">
-    <title lang="en">TVP@TTV Pend. Moral Tahun 4</title>
-    <desc lang="en">Topik ini membincangkan tentang adab dalam pergaulan dengan jiran. Seterusnya, menerangkan secara terperinci tentang kepentingan mengamalkan adab dalam pergaulan dengan jiran.   </desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206103000 +0800" channel="603.astro">
-    <title lang="en">TVP@TTV Pend. Moral Tahun 3</title>
-    <desc lang="en">Tajuk ini membincangkan tentang hormati warga sekolah dan pelawat, dan menjelaskan cara menghormati warga sekolah dan pelawat.  </desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="603.astro">
-    <title lang="en">TVP@TTV Pend. Moral Tahun 4</title>
-    <desc lang="en">Topik ini membincangkan tentang contoh perlakuan menghormati jiran. Seterusnya, tajuk ini akan menerangkan secara terperinci tentang cara menghormati jiran serta kelebihan amalan menghormati jiran.  </desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206111000 +0800" channel="603.astro">
-    <title lang="en">Upin &amp; Ipin Iqra</title>
-    <desc lang="en">Mengekalkan Upin &amp; Ipin dan kawan - kawan sebagai watak utama. Saksikan keletah mereka belajar mengaji.</desc>
-  </programme>
-  <programme start="20261206111000 +0800" stop="20261206112000 +0800" channel="603.astro">
-    <title lang="en">Upin &amp; Ipin Iqra</title>
-    <desc lang="en">Mengekalkan Upin &amp; Ipin dan kawan - kawan sebagai watak utama. Saksikan keletah mereka belajar mengaji.</desc>
-  </programme>
-  <programme start="20261206112000 +0800" stop="20261206113000 +0800" channel="603.astro">
-    <title lang="en">Upin &amp; Ipin Iqra</title>
-    <desc lang="en">Mengekalkan Upin &amp; Ipin dan kawan - kawan sebagai watak utama. Saksikan keletah mereka belajar mengaji.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206114000 +0800" channel="603.astro">
-    <title lang="en">Upin &amp; Ipin Iqra</title>
-    <desc lang="en">Mengekalkan Upin &amp; Ipin dan kawan - kawan sebagai watak utama. Saksikan keletah mereka belajar mengaji.</desc>
-  </programme>
-  <programme start="20261206114000 +0800" stop="20261206115000 +0800" channel="603.astro">
-    <title lang="en">Upin &amp; Ipin Iqra</title>
-    <desc lang="en">Mengekalkan Upin &amp; Ipin dan kawan - kawan sebagai watak utama. Saksikan keletah mereka belajar mengaji.</desc>
-  </programme>
-  <programme start="20261206115000 +0800" stop="20261206120000 +0800" channel="603.astro">
-    <title lang="en">Upin &amp; Ipin Iqra</title>
-    <desc lang="en">Mengekalkan Upin &amp; Ipin dan kawan - kawan sebagai watak utama. Saksikan keletah mereka belajar mengaji.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206121500 +0800" channel="603.astro">
     <title lang="en">Kisah Omar &amp; Hana</title>
@@ -72087,46 +71155,6 @@
   <programme start="20261213053000 +0800" stop="20261213060000 +0800" channel="603.astro">
     <title lang="en">Hikayat Putera Shazlan Siri 3</title>
     <desc lang="en">Kisah Shazlan bersama buku dan barang-barang ajaibnya yang selalu membantu ketika diperlukan namun menjadi bebanan apabila sesekali berada di luar kawalan. Lakonan Adik Fimie dan Abby Abadi.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="611.astro">
-    <title lang="en">ABC Monsters</title>
-    <desc lang="en"> First, they ran into their friend Mick Murphy the Mechanic. Mick had dropped his lucky marbles and had wanted to play marbles with Molly. So the gang helped Mick to collect and count all his marbles.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206100500 +0800" channel="611.astro">
-    <title lang="en">Chacha &amp; Dina</title>
-    <desc lang="en">Kenalkan ChaCha &amp; Dina! Dua beradik yang asyik bertengkar namun tidak boleh berpisah. Walaupun mempunyai banyak perbezaan, ikatan meraka semakin kukuh dengan setiap gelak ketawa dan pengembaraan. </desc>
-  </programme>
-  <programme start="20261206100500 +0800" stop="20261206101000 +0800" channel="611.astro">
-    <title lang="en">Chacha &amp; Dina</title>
-    <desc lang="en">Kenalkan ChaCha &amp; Dina! Dua beradik yang asyik bertengkar namun tidak boleh berpisah. Walaupun mempunyai banyak perbezaan, ikatan meraka semakin kukuh dengan setiap gelak ketawa dan pengembaraan. </desc>
-  </programme>
-  <programme start="20261206101000 +0800" stop="20261206101500 +0800" channel="611.astro">
-    <title lang="en">Chacha &amp; Dina</title>
-    <desc lang="en">Kenalkan ChaCha &amp; Dina! Dua beradik yang asyik bertengkar namun tidak boleh berpisah. Walaupun mempunyai banyak perbezaan, ikatan meraka semakin kukuh dengan setiap gelak ketawa dan pengembaraan. </desc>
-  </programme>
-  <programme start="20261206101500 +0800" stop="20261206102000 +0800" channel="611.astro">
-    <title lang="en">Chacha &amp; Dina</title>
-    <desc lang="en">Kenalkan ChaCha &amp; Dina! Dua beradik yang asyik bertengkar namun tidak boleh berpisah. Walaupun mempunyai banyak perbezaan, ikatan meraka semakin kukuh dengan setiap gelak ketawa dan pengembaraan. </desc>
-  </programme>
-  <programme start="20261206102000 +0800" stop="20261206102500 +0800" channel="611.astro">
-    <title lang="en">Chacha &amp; Dina</title>
-    <desc lang="en">Kenalkan ChaCha &amp; Dina! Dua beradik yang asyik bertengkar namun tidak boleh berpisah. Walaupun mempunyai banyak perbezaan, ikatan meraka semakin kukuh dengan setiap gelak ketawa dan pengembaraan. </desc>
-  </programme>
-  <programme start="20261206102500 +0800" stop="20261206103000 +0800" channel="611.astro">
-    <title lang="en">Chacha &amp; Dina</title>
-    <desc lang="en">Kenalkan ChaCha &amp; Dina! Dua beradik yang asyik bertengkar namun tidak boleh berpisah. Walaupun mempunyai banyak perbezaan, ikatan meraka semakin kukuh dengan setiap gelak ketawa dan pengembaraan. </desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206104000 +0800" channel="611.astro">
-    <title lang="en">Pada Zaman Dahulu</title>
-    <desc lang="en">Aki semakin bijak untuk mendekati dan menasihati cucu-cucunya melalui cerita-cerita Sang Kancil. Aris dan Ara pula sudah tidak janggal lagi tinggal di kampung.</desc>
-  </programme>
-  <programme start="20261206104000 +0800" stop="20261206105000 +0800" channel="611.astro">
-    <title lang="en">Pada Zaman Dahulu</title>
-    <desc lang="en">Aki semakin bijak untuk mendekati dan menasihati cucu-cucunya melalui cerita-cerita Sang Kancil. Aris dan Ara pula sudah tidak janggal lagi tinggal di kampung.</desc>
-  </programme>
-  <programme start="20261206105000 +0800" stop="20261206110000 +0800" channel="611.astro">
-    <title lang="en">Pada Zaman Dahulu</title>
-    <desc lang="en">Aki semakin bijak untuk mendekati dan menasihati cucu-cucunya melalui cerita-cerita Sang Kancil. Aris dan Ara pula sudah tidak janggal lagi tinggal di kampung.</desc>
   </programme>
   <programme start="20261206110000 +0800" stop="20261206123000 +0800" channel="611.astro">
     <title lang="en">Tangkis</title>
@@ -75996,26 +75024,6 @@
     <title lang="en">Kisah Omar &amp; Hana</title>
     <desc lang="en">Mulakan Dengan Bismllah - Mari sertai Omar &amp; Hana bersama keluarga dan rakan-rakan belajar nilai-nilai Islam melalui lagu-lagu dan kisah-kisah Islamik. Alhamdulillah.</desc>
   </programme>
-  <programme start="20261206091800 +0800" stop="20261206094800 +0800" channel="615.astro">
-    <title lang="en">Submarine Jim</title>
-    <desc lang="en">Discovering his inner handyman, Jim joins the urchins.</desc>
-  </programme>
-  <programme start="20261206094800 +0800" stop="20261206101800 +0800" channel="615.astro">
-    <title lang="en">Coop Troop</title>
-    <desc lang="en">Albert eats a painting after thinking it was real and is now in a panic! He needs the Troop&#x27;s help urgently!</desc>
-  </programme>
-  <programme start="20261206101800 +0800" stop="20261206104800 +0800" channel="615.astro">
-    <title lang="en">The Wonderfully Weird World of Gumball</title>
-    <desc lang="en">Gumball and Penny defy fate, staying together all day.</desc>
-  </programme>
-  <programme start="20261206104800 +0800" stop="20261206111800 +0800" channel="615.astro">
-    <title lang="en">Teen Titans Go!</title>
-    <desc lang="en">The Titans compete to be the best mom on Mother&#x27;s Day.</desc>
-  </programme>
-  <programme start="20261206111800 +0800" stop="20261206114800 +0800" channel="615.astro">
-    <title lang="en">Unikitty</title>
-    <desc lang="en">Puppycorn loses his first tooth.</desc>
-  </programme>
   <programme start="20261206114800 +0800" stop="20261206121800 +0800" channel="615.astro">
     <title lang="en">Adventure Time: Side Quests</title>
     <desc lang="en">Finn helps Jake confront his bottled demon curses!</desc>
@@ -76923,30 +75931,6 @@
   <programme start="20261213050300 +0800" stop="20261213060300 +0800" channel="615.astro">
     <title lang="en">Mr Bean: the Animated Series</title>
     <desc lang="en">Mr Bean must protect a pricey dress he plans to return.</desc>
-  </programme>
-  <programme start="20261206094500 +0800" stop="20261206100500 +0800" channel="616.astro">
-    <title lang="en">The Thundermans: Undercover</title>
-    <desc lang="en">After Chloe&#x27;s birthday party is cancelled, Max and Phoebe compete to throw her a new one. When Max&#x27;s time-stopping birthday gift falls into the wrong hands, he must work with Phoebe to stop some party...</desc>
-  </programme>
-  <programme start="20261206100500 +0800" stop="20261206103000 +0800" channel="616.astro">
-    <title lang="en">Danger Force</title>
-    <desc lang="en">The Supies! Swellview&#x27;s biggest night for superheros, and Captain Man is not invited. Danger Force enlists Henry&#x27;s help to make sure the night goes off without a hitch!</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206105500 +0800" channel="616.astro">
-    <title lang="en">Henry Danger</title>
-    <desc lang="en">When Kid Danger publicly breaks his arm, Henry and the gang have to find a way to keep his secret safe.</desc>
-  </programme>
-  <programme start="20261206105500 +0800" stop="20261206112000 +0800" channel="616.astro">
-    <title lang="en">The Loud House</title>
-    <desc lang="en">Lori takes a waitressing job at Dad&#x27;s restaurant, but it turns out that serving is harder than she anticipated. // Spurred on by a classmate&#x27;s mocking about Charles, Lana decides to train him to compete...</desc>
-  </programme>
-  <programme start="20261206112000 +0800" stop="20261206114000 +0800" channel="616.astro">
-    <title lang="en">The Loud House</title>
-    <desc lang="en">Lucy faces off against her friend Haiku to become the new president of the Young Morticians&#x27; Club at school. // Leni is promoted to temporary manager at work, but she worries about remaining good...</desc>
-  </programme>
-  <programme start="20261206114000 +0800" stop="20261206120000 +0800" channel="616.astro">
-    <title lang="en">The Loud House</title>
-    <desc lang="en">When a fancy new grocery store opens on the block, Bobby rallies the family to do everything they can to compete.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206122500 +0800" channel="616.astro">
     <title lang="en">SpongeBob SquarePants</title>
@@ -78739,30 +77723,6 @@
   <programme start="20261213053500 +0800" stop="20261213060000 +0800" channel="616.astro">
     <title lang="en">Tales of the Teenage Mutant Ninja Turtles</title>
     <desc lang="en">All of Raph&#x27;s dreams have come true as he fights Rocksteady, Bebop, and Mondo Gecko in the underground Mutant Battle Arena. But he doesn&#x27;t realize he&#x27;s walked right into a trap set by Kitsune and her...</desc>
-  </programme>
-  <programme start="20261206093500 +0800" stop="20261206095500 +0800" channel="617.astro">
-    <title lang="en">Tim Rex in Space</title>
-    <desc lang="en">Tommy is in a Rocket Race, Tim supports his brother. // Tim distracts Tia when Tusky is in the washing machine. // The kids become the parents and the parents become the kids.</desc>
-  </programme>
-  <programme start="20261206095500 +0800" stop="20261206102000 +0800" channel="617.astro">
-    <title lang="en">Rubble &amp; Crew</title>
-    <desc lang="en">When Camila the truck driver needs a place to stop and eat, the pups and Cafe Carl have a fancy idea. But is it too fancy? // Park Ranger Rose and Rosie the goat are putting on a show! But when Rosie...</desc>
-  </programme>
-  <programme start="20261206102000 +0800" stop="20261206104000 +0800" channel="617.astro">
-    <title lang="en">Santiago of the Seas</title>
-    <desc lang="en">Bonnie steals Lorelai&#x27;s bracelet, turning herself into a mermaid and while trapping Lorelai in human form! // Santi and crew must overcome ghostly shenanigans to save Cecilia from the dreaded Ghost Ship</desc>
-  </programme>
-  <programme start="20261206104000 +0800" stop="20261206110500 +0800" channel="617.astro">
-    <title lang="en">DORA</title>
-    <desc lang="en">Dora stops a frantic octopus Swiper and saves the Pearl Day Party! // Dora meets Raquel the Rock Lobster and helps her get the missing instruments back in time to play at the big music show!</desc>
-  </programme>
-  <programme start="20261206110500 +0800" stop="20261206112500 +0800" channel="617.astro">
-    <title lang="en">Blue&#x27;s Clues &amp; You</title>
-    <desc lang="en">Josh can&#x27;t wait to perform at the Panagbenga Festival in the Philippines with Blue and Rainbow Puppy! But when he loses his lucky seashell, he feels too nervous to perform! Josh needs YOUR help to get...</desc>
-  </programme>
-  <programme start="20261206112500 +0800" stop="20261206115000 +0800" channel="617.astro">
-    <title lang="en">Mr. Crocodile</title>
-    <desc lang="en">Daisy and Mr. Crocodile throw a community picnic to help their neighbors become friends. // Daisy and Mr. Crocodile investigate who has broken Martin&#x27;s garden gnome.</desc>
   </programme>
   <programme start="20261206115000 +0800" stop="20261206121500 +0800" channel="617.astro">
     <title lang="en">BARBAPAPA - One Big Happy Family!</title>
@@ -81032,26 +79992,6 @@
     <title lang="en">BARBAPAPA - One Big Happy Family!</title>
     <desc lang="en">Barbazoo have plenty of things to write about in his diary! // After reading the biography of Nellie Bly, Barbalib is determined to become a Great Reporter!</desc>
   </programme>
-  <programme start="20261206093300 +0800" stop="20261206100900 +0800" channel="618.astro">
-    <title lang="en">Lellobee City Farm</title>
-    <desc lang="en">It&#x27;s time for singing fun! Learn your ABCs, wash your hands before you eat and get ready for a sleepover at Grandma Mei&#x27;s house.</desc>
-  </programme>
-  <programme start="20261206100900 +0800" stop="20261206103000 +0800" channel="618.astro">
-    <title lang="en">Lellobee City Farm</title>
-    <desc lang="en">It&#x27;s time for singing fun! Learn your ABCs, wash your hands before you eat and get ready for a sleepover at Grandma Mei&#x27;s house.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110500 +0800" channel="618.astro">
-    <title lang="en">CoComelon</title>
-    <desc lang="en">Yummy! It&#x27;s time to eat with JJ. Learn about healthy vegetables and have fun baking in this tasty, song-filled story.</desc>
-  </programme>
-  <programme start="20261206110500 +0800" stop="20261206113300 +0800" channel="618.astro">
-    <title lang="en">Dance Party</title>
-    <desc lang="en">March along to &#x27;John Jacob Jingleheimer Schmidt!&#x27; Get in the holiday spirit, see what&#x27;s down by the bay and swim like a mermaid.</desc>
-  </programme>
-  <programme start="20261206113300 +0800" stop="20261206115600 +0800" channel="618.astro">
-    <title lang="en">CoComelon</title>
-    <desc lang="en">Yummy! It&#x27;s time to eat with JJ. Learn about healthy vegetables and have fun baking in this tasty, song-filled story.</desc>
-  </programme>
   <programme start="20261206115600 +0800" stop="20261206122400 +0800" channel="618.astro">
     <title lang="en">Little Angel</title>
     <desc lang="en">Let&#x27;s learn how to get ready! Baby John discovers how to make daily routines like brushing his teeth and getting dressed into a fun and musical game.</desc>
@@ -82279,26 +81219,6 @@
   <programme start="20261213035300 +0800" stop="20261213060000 +0800" channel="618.astro">
     <title lang="en">Little Baby Bum: Lullabies</title>
     <desc lang="en">Little Baby Bum is here to help you fall to sleep; with soothing, relaxing animated lullabies</desc>
-  </programme>
-  <programme start="20261206093100 +0800" stop="20261206095900 +0800" channel="619.astro">
-    <title lang="en">Blippi</title>
-    <desc lang="en">It&#x27;s time to get creative with Blippi! Join him as he explores the world of arts and crafts, making amazing things with his imagination.</desc>
-  </programme>
-  <programme start="20261206095900 +0800" stop="20261206103100 +0800" channel="619.astro">
-    <title lang="en">Meekah</title>
-    <desc lang="en">Meekah visits O2B Kids! She learns hip hop and ballet dance moves and makes elephant toothpaste!</desc>
-  </programme>
-  <programme start="20261206103100 +0800" stop="20261206105500 +0800" channel="619.astro">
-    <title lang="en">Meekah</title>
-    <desc lang="en">Meekah visits O2B Kids! She learns hip hop and ballet dance moves and makes elephant toothpaste!</desc>
-  </programme>
-  <programme start="20261206105500 +0800" stop="20261206112800 +0800" channel="619.astro">
-    <title lang="en">Oddbods</title>
-    <desc lang="en">The Oddbods have new problems! Pogo meets his match in an annoying bird and a fever hits the cul-de-sac!</desc>
-  </programme>
-  <programme start="20261206112800 +0800" stop="20261206115900 +0800" channel="619.astro">
-    <title lang="en">Oddbods</title>
-    <desc lang="en">The Oddbods have new problems! Pogo meets his match in an annoying bird and a fever hits the cul-de-sac!</desc>
   </programme>
   <programme start="20261206115900 +0800" stop="20261206123000 +0800" channel="619.astro">
     <title lang="en">Oddbods</title>
@@ -83720,18 +82640,6 @@
     <title lang="en">Oddbods</title>
     <desc lang="en">The Oddbods have problems! Fuse is terrified of a tiny spider and Slick pretends Jeff&#x27;s house is his own!</desc>
   </programme>
-  <programme start="20261206091000 +0800" stop="20261206100000 +0800" channel="701.astro">
-    <title lang="en">FBI: INTERNATIONAL</title>
-    <desc lang="en">The Fly Team heads to Poland to track down the mastermind behind a kidnapping.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206105500 +0800" channel="701.astro">
-    <title lang="en">THE RAINMAKER</title>
-    <desc lang="en">After the Great Benefit verdict, Rudy gets fan mail as Deck focuses on a detained boy&#x27;s letter. Bruiser faces money woes and Tom&#x27;s legal trouble, while an old rival joins the opposing firm.</desc>
-  </programme>
-  <programme start="20261206105500 +0800" stop="20261206115000 +0800" channel="701.astro">
-    <title lang="en">HUDSON &amp; REX</title>
-    <desc lang="en">When Jesse&#x27;s music teacher is killed at his recording studio, Charlie and Rex link the crime to a seemingly unrelated murder.</desc>
-  </programme>
   <programme start="20261206115000 +0800" stop="20261206124500 +0800" channel="701.astro">
     <title lang="en">HUDSON &amp; REX</title>
     <desc lang="en">Charlie and Rex&#x27;s home turns into a crime scene when they find a stranger dying in their kitchen.</desc>
@@ -84448,14 +83356,6 @@
     <title lang="en">FBI: INTERNATIONAL</title>
     <desc lang="en">The Fly Team attempts to salvage the Greg Csonka case to secure Csonka&#x27;s conviction.</desc>
   </programme>
-  <programme start="20261206091000 +0800" stop="20261206101000 +0800" channel="702.astro">
-    <title lang="en">Celebrity Wheel of Fortune</title>
-    <desc lang="en">Hosted by Pat Sajak and Vanna White, &#x27;Celebrity Wheel of Fortune&#x27; welcomes celebrities to solve word puzzles for a chance to win up to $1 million. All of the money won goes to a charity of their choice.</desc>
-  </programme>
-  <programme start="20261206101000 +0800" stop="20261206114000 +0800" channel="702.astro">
-    <title lang="en">Survivor</title>
-    <desc lang="en">Survivor 51 introduces the &#x27;Open Era,&#x27; featuring a fresh cast of 21 players in Fiji competing over 26 days.</desc>
-  </programme>
   <programme start="20261206114000 +0800" stop="20261206124000 +0800" channel="702.astro">
     <title lang="en">Snapped: Killer Couples</title>
     <desc lang="en">A small town in Washington is rocked after a local man is found shot to death in his home. Police wonder if his complicated love life played a role until a string of robberies exposes a dangerous couple.</desc>
@@ -85079,14 +83979,6 @@
   <programme start="20261213051000 +0800" stop="20261213061000 +0800" channel="702.astro">
     <title lang="en">Sheriff Country</title>
     <desc lang="en">When a dangerous case hits close to home for Hank, Mickey and the team race to protect someone he loves while uncovering the secrets that may have put him in danger.</desc>
-  </programme>
-  <programme start="20261206093500 +0800" stop="20261206103500 +0800" channel="703.astro">
-    <title lang="en">Million Dollar Zombie Flips</title>
-    <desc lang="en">James and his team meet Tyler, an aspiring house flipper with a lead on a zombie house, but his little experience makes them question whether he can handle such a big renovation job.</desc>
-  </programme>
-  <programme start="20261206103500 +0800" stop="20261206113500 +0800" channel="703.astro">
-    <title lang="en">Million Dollar Zombie Flips</title>
-    <desc lang="en">James and his team take on new partners, ambitious real estate developers Shannon and Christian, who hope to restore an abandoned mid-century home and make their mark.</desc>
   </programme>
   <programme start="20261206113500 +0800" stop="20261206120500 +0800" channel="703.astro">
     <title lang="en">Jake Makes it Easy</title>
@@ -85743,14 +84635,6 @@
   <programme start="20261213043500 +0800" stop="20261213061500 +0800" channel="703.astro">
     <title lang="en">Secret Life of the Surgeon&#x27;s Wife</title>
     <desc lang="en">When Julia suspects her dental surgeon husband is having an affair, she works to obtain proof before she can initiate a divorce rather than risk losing control of the charity they&#x27;ve built together.</desc>
-  </programme>
-  <programme start="20261206090500 +0800" stop="20261206100500 +0800" channel="706.astro">
-    <title lang="en">Roots</title>
-    <desc lang="en">Despite a violent rebellion, the slave ship Lord Ligonier completes its voyage in 1767, and Kunta Kinte endures the indignity of an Annapolis slave auction.</desc>
-  </programme>
-  <programme start="20261206100500 +0800" stop="20261206110500 +0800" channel="706.astro">
-    <title lang="en">T. J. Hooker</title>
-    <desc lang="en">Romano discovers that the son of an old friend who died in Vietnam is involved in selling stolen liquor to high school students.</desc>
   </programme>
   <programme start="20261206110500 +0800" stop="20261206120500 +0800" channel="706.astro">
     <title lang="en">T. J. Hooker</title>
@@ -86547,22 +85431,6 @@
   <programme start="20261213050500 +0800" stop="20261213060500 +0800" channel="706.astro">
     <title lang="en">Knight Rider</title>
     <desc lang="en">Michael Knight seeks justice and revenge as he goes after the saboteurs who murdered his partner. A high speed, action trailer about a young man who fights for righteousness in an indestructible car.</desc>
-  </programme>
-  <programme start="20261206093300 +0800" stop="20261206100300 +0800" channel="707.astro">
-    <title lang="en">In the Kitchen With Abner and Amanda</title>
-    <desc lang="en">Abner and Amanda share their Preserved Lemon Chicken recipe, which was the main dish at their reception, along with some more delicious Persian recipes.</desc>
-  </programme>
-  <programme start="20261206100300 +0800" stop="20261206102800 +0800" channel="707.astro">
-    <title lang="en">Tropic Like It&#x27;s Hot</title>
-    <desc lang="en">After shedding their restrictive religious past in Utah, a couple&#x27;s ready to start fresh in Rincon, Puerto Rico.</desc>
-  </programme>
-  <programme start="20261206102800 +0800" stop="20261206105800 +0800" channel="707.astro">
-    <title lang="en">Tropic Like It&#x27;s Hot</title>
-    <desc lang="en">After living on their boat for four years, a couple&#x27;s ready to buy a home on the Caribbean island of Bonaire.</desc>
-  </programme>
-  <programme start="20261206105800 +0800" stop="20261206115300 +0800" channel="707.astro">
-    <title lang="en">Passage to Malaysia</title>
-    <desc lang="en">From elaborate religious rituals to hip contemporary events, this episode shows how Malaysia draws its strength by celebrating its inherent diversity.</desc>
   </programme>
   <programme start="20261206115300 +0800" stop="20261206124800 +0800" channel="707.astro">
     <title lang="en">Christmas Cookie Challenge</title>
@@ -87471,26 +86339,6 @@
   <programme start="20261213051300 +0800" stop="20261213060300 +0800" channel="707.astro">
     <title lang="en">Fun Taiwan Adventures</title>
     <desc lang="en">Janet and the bloggers ride on a bamboo raft, enjoying the natural beauty of Taiwan&#x27;s &#x27;Amazon River&#x27;, the Sichao Green Tunnel.</desc>
-  </programme>
-  <programme start="20261206094500 +0800" stop="20261206101000 +0800" channel="709.astro">
-    <title lang="en">Everyday Gourmet</title>
-    <desc lang="en">Justine Schofield inspires home cooks to get more out of their kitchen by simplifying gourmet food.</desc>
-  </programme>
-  <programme start="20261206101000 +0800" stop="20261206104000 +0800" channel="709.astro">
-    <title lang="en">Everyday Gourmet</title>
-    <desc lang="en">Justine Schofield inspires home cooks to get more out of their kitchen by simplifying gourmet food.</desc>
-  </programme>
-  <programme start="20261206104000 +0800" stop="20261206110500 +0800" channel="709.astro">
-    <title lang="en">Eat With David</title>
-    <desc lang="en">David explores a 70-year-old noodle shop and tastes the signature side dish made by its 95-year-old owner -- a story of time, tradition, and craftsmanship.</desc>
-  </programme>
-  <programme start="20261206110500 +0800" stop="20261206113500 +0800" channel="709.astro">
-    <title lang="en">Eat With David</title>
-    <desc lang="en">David dives into the energetic morning streets of Taipei, sampling everything from soy milk and youtiao (fried dough sticks) to scallion pancakes and congee.</desc>
-  </programme>
-  <programme start="20261206113500 +0800" stop="20261206120000 +0800" channel="709.astro">
-    <title lang="en">Ready Jet Cook</title>
-    <desc lang="en">Jet Tila reinvents tradition and puts his signature twist on a one-hour Peking-style duck and a cozy Thai congee.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="709.astro">
     <title lang="en">Ready Jet Cook</title>
@@ -88728,14 +87576,6 @@
     <title lang="en">From the Source</title>
     <desc lang="en">Katie visits Jacobsen Salt Co. on the Oregon coast to learn how salt is harvested.</desc>
   </programme>
-  <programme start="20261206094000 +0800" stop="20261206103500 +0800" channel="714.astro">
-    <title lang="en">Cold Case Files: DNA Speaks</title>
-    <desc lang="en">When 27-year-old Stefanie Watson&#x27;s blood-smeared car is found in a Maryland parking lot, her family clings to hope that she is still alive.</desc>
-  </programme>
-  <programme start="20261206103500 +0800" stop="20261206113000 +0800" channel="714.astro">
-    <title lang="en">The Double Kidnap of Teddy Wang</title>
-    <desc lang="en">The kidnappings of Hong Kong tycoon Teddy Wang led to the world&#x27;s largest ransoms and a court battle over his estate between his father and his wife.</desc>
-  </programme>
   <programme start="20261206113000 +0800" stop="20261206122500 +0800" channel="714.astro">
     <title lang="en">Cold Case Files: Dead West</title>
     <desc lang="en">After beloved matriarch Sherry Black, 64, is murdered in her rare books store in Salt Lake City, investigators suspect theft as the motive.</desc>
@@ -89519,14 +88359,6 @@
   <programme start="20261213050500 +0800" stop="20261213060500 +0800" channel="714.astro">
     <title lang="en">Al Maunah: the Malaysian Arms Heist</title>
     <desc lang="en">The largest arms heist in Malaysian history becomes a 5-day hostage standoff after Special Branch officers sent to investigate are captured, tortured, and killed.</desc>
-  </programme>
-  <programme start="20261206093500 +0800" stop="20261206102500 +0800" channel="715.astro">
-    <title lang="en">Married to Real Estate</title>
-    <desc lang="en">Expectant newlyweds inherited his parents&#x27; house in southwest Atlanta, but the home needs a revamp before their baby arrives.</desc>
-  </programme>
-  <programme start="20261206102500 +0800" stop="20261206111500 +0800" channel="715.astro">
-    <title lang="en">Hoarding for the Holidays</title>
-    <desc lang="en">St. Nick&#x27;s holiday obsession causes tension, a couple debates decor overload, and a collector reveals the truth behind her festive spending.</desc>
   </programme>
   <programme start="20261206111500 +0800" stop="20261206120500 +0800" channel="715.astro">
     <title lang="en">Lakefront Bargain Hunt Renovation</title>
@@ -90604,10 +89436,6 @@
     <title lang="en">House Hunters International</title>
     <desc lang="en">A Tennessee couple with three kids looks for a budget-friendly home with beachy charm and family practicality in Nice, France.</desc>
   </programme>
-  <programme start="20261206090000 +0800" stop="20261206104500 +0800" channel="801.astro">
-    <title lang="en">Hoki Piala TNB 2026: SF 1</title>
-    <desc lang="en">Hoki Piala TNB 2026 Separuh Akhir dari Ipoh, Perak.</desc>
-  </programme>
   <programme start="20261206104500 +0800" stop="20261206123000 +0800" channel="801.astro">
     <title lang="en">Hoki Piala TNB 2026: SF 2</title>
     <desc lang="en">Hoki Piala TNB 2026 Separuh Akhir dari Ipoh, Perak.</desc>
@@ -91668,14 +90496,6 @@
     <title lang="en">Hari ke-4: Maybank Championship 2026</title>
     <desc lang="en">LPGA Tour: Maybank Championship 2026 dari Kuala Lumpur, Malaysia.</desc>
   </programme>
-  <programme start="20261206080000 +0800" stop="20261206100000 +0800" channel="803.astro">
-    <title lang="en">MSL 2026/27: SEL lwn DPMM</title>
-    <desc lang="en">Liga Super 2026/27 perlawanan ke-52: Selangor FC lwn DPMM dari Stadium Majlis Bandaraya Petaling Jaya, Selangor.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206120000 +0800" channel="803.astro">
-    <title lang="en">ACLTWO 2026/27: Kitchee SC lwn Kuching City FC</title>
-    <desc lang="en">ACLTWO 2026/27: MD6: Kitchee SC lwn Kuching City FC dari Stadium Mong Kok, Kowloon, Hong Kong. </desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206140000 +0800" channel="803.astro">
     <title lang="en">ACLE 2026/2027: Johor Darul Ta&#x27;zim lwn Daejeon</title>
     <desc lang="en">ACLE 2026/27: MD6: Johor Darul Ta&#x27;zim lwn Daejeon Hanacitizen dari Stadium Sultan Ibrahim, Iskandar Puteri, Johor, Malaysia.</desc>
@@ -91701,12 +90521,12 @@
     <desc lang="en">(Langsung) Liga Super 2026/27 perlawanan ke-53: Johor Darul Ta&#x27;zim lwn Kuala Lumpur City FC dari Stadium Sultan Ibrahim, Iskandar Puteri, Johor Bahru.</desc>
   </programme>
   <programme start="20261206224500 +0800" stop="20261206225500 +0800" channel="803.astro">
-    <title lang="en">Legasi Sang Harimau - Datuk Santokh Singh</title>
+    <title lang="en">Legasi Sang Harimau – Datuk Santokh Singh</title>
     <desc lang="en">Mengimbau kenangan dan kegemilangan Datuk Santokh Singh bersama Harimau Malaya. Legasi beliau terus menjadi inspirasi kepada generasi pemain bola sepak negara hingga ke hari ini.</desc>
   </programme>
   <programme start="20261206225500 +0800" stop="20261207010000 +0800" channel="803.astro">
-    <title lang="en">MSL 2026/27: KRW lwn NSE</title>
-    <desc lang="en">Liga Super 2026/27 perlawanan ke-49: Kelantan Red Warrior FC lwn Negeri Sembilan FC dari Stadium Sultan Muhammad ke-IV, Kota Bharu, Kelantan.</desc>
+    <title lang="en">MSL 2026/27: SAB lwn MEL</title>
+    <desc lang="en">Liga Super 2026/27 perlawanan ke-51: Sabah FC lwn Melaka FC dari Stadium Likas, Kota Kinabalu, Sabah.</desc>
   </programme>
   <programme start="20261207010000 +0800" stop="20261207020000 +0800" channel="803.astro">
     <title lang="en">Bola Dulu Baru Kamu!</title>
@@ -92095,14 +90915,6 @@
   <programme start="20261213040000 +0800" stop="20261213060000 +0800" channel="803.astro">
     <title lang="en">MSL 2026/27: NSE lwn TER</title>
     <desc lang="en">Liga Super 2026/27 perlawanan ke-44: Negeri Sembilan FC lwn Terengganu FC dari Stadium Tuanku Abdul Rahman, Paroi, Negeri Sembilan.</desc>
-  </programme>
-  <programme start="20261206080000 +0800" stop="20261206100000 +0800" channel="804.astro">
-    <title lang="en">ACLTWO 2026/27: Tampines lwn Svay Rieng</title>
-    <desc lang="en">ACLTWO 2026/27: MD3: Tampines Rovers FC lwn Preah Khan Reach Svay Rieng FC dari Stadium Jalan Besar, Kallang, Singapura.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206120000 +0800" channel="804.astro">
-    <title lang="en">MSL 2026/27: PEN lwn SCT</title>
-    <desc lang="en">Liga Super 2026/27 perlawanan ke-50: Penang FC lwn Star City FC dari Stadium Bandaraya Pulau Pinang, Georgetown, Pulau Pinang.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206140000 +0800" channel="804.astro">
     <title lang="en">MSL 2025/26: JDT lwn IFC</title>
@@ -92495,30 +91307,6 @@
   <programme start="20261213040000 +0800" stop="20261213060000 +0800" channel="804.astro">
     <title lang="en">AFC Champions League Elite 2026/27: Al Ahli lwn Pakhtakor</title>
     <desc lang="en">AFC Champions League Elite 2026/27: Al Ahli Saudi FC lwn Pakhtakor dari Stadium King Abdullah Sports City, Jeddah, Arab Saudi.</desc>
-  </programme>
-  <programme start="20261206090000 +0800" stop="20261206104500 +0800" channel="806.astro">
-    <title lang="en">Tnb Malaysian Hockey League (tnbmhl) 2025</title>
-    <desc lang="en">Saksikan ulangan kejohanan TNB Malaysia Hockey League (TNBMHL) 2025 .</desc>
-  </programme>
-  <programme start="20261206104500 +0800" stop="20261206110000 +0800" channel="806.astro">
-    <title lang="en">Kapsul Rtm Sports</title>
-    <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206111500 +0800" channel="806.astro">
-    <title lang="en">Sport Shoot</title>
-    <desc lang="en">Di sebalik tabir dunia sukan tanah air melalui keindahan seni fotografi dan visual aksi sukan</desc>
-  </programme>
-  <programme start="20261206111500 +0800" stop="20261206113000 +0800" channel="806.astro">
-    <title lang="en">Kapsul Rtm Sports</title>
-    <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206114500 +0800" channel="806.astro">
-    <title lang="en">Konti Sukan</title>
-    <desc lang="en">Rancangan bual bicara Konti Sukan yang bersiaran dari konti radio negeri-negeri setiap hari Selasa dan Khamis, mengupas aktiviti pembangunan sukan negeri, bersama tetamu jemputan mereka.</desc>
-  </programme>
-  <programme start="20261206114500 +0800" stop="20261206120000 +0800" channel="806.astro">
-    <title lang="en">Sport Shoot</title>
-    <desc lang="en">Di sebalik tabir dunia sukan tanah air melalui keindahan seni fotografi dan visual aksi sukan.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="806.astro">
     <title lang="en">Neo Arena: Sukan Alaf Baharu</title>
@@ -93432,10 +92220,6 @@
     <title lang="en">Get Fit Get Focus</title>
     <desc lang="en">Berkongsi gaya hidup aktif, amalan kecergasan , serta teknik mengekalkan fokus mental dan disiplin diri yang tinggi</desc>
   </programme>
-  <programme start="20261206080000 +0800" stop="20261206100000 +0800" channel="810.astro">
-    <title lang="en">DFB: Holstein Kiel vs Koln</title>
-    <desc lang="en">DFB-Pokal 2026/27: Round of 16: Holstein Kiel vs 1. FC Koln, from Holstein-Stadion in Kiel, Germany.</desc>
-  </programme>
   <programme start="20261206100000 +0800" stop="20261206131000 +0800" channel="810.astro">
     <title lang="en">PL: Chelsea vs Liverpool</title>
     <desc lang="en">Premier League 2026/27: Match Week 14: Chelsea vs Liverpool, from Stamford Bridge.</desc>
@@ -93444,9 +92228,13 @@
     <title lang="en">(D) DFB: Bochum vs Augsburg</title>
     <desc lang="en">Delayed: DFB-Pokal 2026/27: Round of 16: VfL Bochum vs FC Augsburg, from Vonovia Ruhrstadion in Bochum, Germany.</desc>
   </programme>
-  <programme start="20261206151000 +0800" stop="20261206180000 +0800" channel="810.astro">
+  <programme start="20261206151000 +0800" stop="20261206171000 +0800" channel="810.astro">
     <title lang="en">PL: Man Utd vs Coventry</title>
     <desc lang="en">Premier League 2026/27: Match Week 14: Manchester United vs Coventry City, from Old Trafford.</desc>
+  </programme>
+  <programme start="20261206171000 +0800" stop="20261206180000 +0800" channel="810.astro">
+    <title lang="en">Reaction Sports 2026: Nov Edition</title>
+    <desc lang="en">Reaction Sports showcases the “best bits” from the world of high adrenaline action sports.</desc>
   </programme>
   <programme start="20261206180000 +0800" stop="20261206200500 +0800" channel="810.astro">
     <title lang="en">PL: Brentford vs Man City</title>
@@ -93816,11 +92604,11 @@
     <title lang="en">Spartan Ultra World C&#x27;ship 2026 Final Program Hls</title>
     <desc lang="en">The 2026 Spartan Ultra World Championship final program highlights from Morzine, Avoriaz, Portes du Soleil, France</desc>
   </programme>
-  <programme start="20261206091000 +0800" stop="20261206120000 +0800" channel="811.astro">
+  <programme start="20261206091000 +0800" stop="20261206123000 +0800" channel="811.astro">
     <title lang="en">PL: Chelsea vs Liverpool</title>
     <desc lang="en">Premier League 2026/27: Match Week 14: Chelsea vs Liverpool, from Stamford Bridge.</desc>
   </programme>
-  <programme start="20261206120000 +0800" stop="20261206145000 +0800" channel="811.astro">
+  <programme start="20261206123000 +0800" stop="20261206145000 +0800" channel="811.astro">
     <title lang="en">PL: Man Utd vs Coventry</title>
     <desc lang="en">Premier League 2026/27: Match Week 14: Manchester United vs Coventry City, from Old Trafford.</desc>
   </programme>
@@ -94235,22 +93023,6 @@
   <programme start="20261213040000 +0800" stop="20261213065000 +0800" channel="811.astro">
     <title lang="en">PL: Chelsea vs Liverpool</title>
     <desc lang="en">Premier League 2026/27: Match Week 14: Chelsea vs Liverpool, from Stamford Bridge.</desc>
-  </programme>
-  <programme start="20261206093000 +0800" stop="20261206100000 +0800" channel="812.astro">
-    <title lang="en">Match Hls 26/27: MW14: Avl V Cry</title>
-    <desc lang="en">Each Premier League game from the 2026/27 season condensed into an individual 26-minute highlights show.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206103000 +0800" channel="812.astro">
-    <title lang="en">Match Hls 26/27: MW14: Nfo V Bha</title>
-    <desc lang="en">Each Premier League game from the 2026/27 season condensed into an individual 26-minute highlights show.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="812.astro">
-    <title lang="en">Match Hls 26/27: MW14: Bre V Mci</title>
-    <desc lang="en">Each Premier League game from the 2026/27 season condensed into an individual 26-minute highlights show.</desc>
-  </programme>
-  <programme start="20261206110000 +0800" stop="20261206120000 +0800" channel="812.astro">
-    <title lang="en">The Saturday Wrap</title>
-    <desc lang="en">A complete review of all the day&#x27;s Premier League football, with highlights and studio discussion. The Saturday Wrap broadcasts immediately after Premier League Live on Saturday.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206123000 +0800" channel="812.astro">
     <title lang="en">The Big Interview: Ep13: Alan Shearer</title>
@@ -95136,10 +93908,6 @@
     <title lang="en">Match Hls 26/27: MW15: Ful V Bre</title>
     <desc lang="en">Each Premier League game from the 2026/27 season condensed into an individual 26-minute highlights show.</desc>
   </programme>
-  <programme start="20261206060000 +0800" stop="20261206120000 +0800" channel="813.astro">
-    <title lang="en">Astro Premier League 3</title>
-    <desc lang="en">Catch the live broadcast of Premier League 2026/27: Match Week 14: Newcastle United vs Sunderland at 2200hrs.</desc>
-  </programme>
   <programme start="20261206120000 +0800" stop="20261206180000 +0800" channel="813.astro">
     <title lang="en">Astro Premier League 3</title>
     <desc lang="en">Catch the live broadcast of Premier League 2026/27: Match Week 14: Newcastle United vs Sunderland at 2200hrs.</desc>
@@ -95191,14 +93959,6 @@
   <programme start="20261213011500 +0800" stop="20261213060000 +0800" channel="813.astro">
     <title lang="en">Astro Premier League 3</title>
     <desc lang="en">Catch the live broadcast of Premier League 2026/27: Match Week 15: Sunderland vs Nottingham Forest at 2200hrs.</desc>
-  </programme>
-  <programme start="20261206080000 +0800" stop="20261206100000 +0800" channel="814.astro">
-    <title lang="en">(D) FA Cup: Dover vs Leicester</title>
-    <desc lang="en">Delayed: Emirates FA Cup 2026/27: Round 2: Dover Athletic vs Leicester City, from Crabble/Megger Community Stadium, Dover.</desc>
-  </programme>
-  <programme start="20261206100000 +0800" stop="20261206120000 +0800" channel="814.astro">
-    <title lang="en">Serie A: Monza vs Como</title>
-    <desc lang="en">Serie A 2026/27: Round 14: Monza vs Como, from U-Power Stadium, Monza, Italy.</desc>
   </programme>
   <programme start="20261206120000 +0800" stop="20261206140000 +0800" channel="814.astro">
     <title lang="en">Serie A: Frosinone vs Inter</title>
@@ -95611,10 +94371,6 @@
   <programme start="20261213033500 +0800" stop="20261213060000 +0800" channel="814.astro">
     <title lang="en">(L) Serie A: Como vs Bologna</title>
     <desc lang="en">LIVE: Serie A 2026/27: Round 15: Como vs Bologna, from Stadio Giuseppe Sinigaglia, Como, Italy.</desc>
-  </programme>
-  <programme start="20261206090000 +0800" stop="20261206100000 +0800" channel="815.astro">
-    <title lang="en">BWF Denmark Open: HLS</title>
-    <desc lang="en">Catch the latest news and highlights of BWF World Tour Super 750: VICTOR Denmark Open 2026: Finals.</desc>
   </programme>
   <programme start="20261206100000 +0800" stop="20261206153000 +0800" channel="815.astro">
     <title lang="en">BWF Korea Masters: Finals</title>
@@ -96236,14 +94992,6 @@
     <title lang="en">WST 2026/27: UK Championship</title>
     <desc lang="en">Catch the live broadcast of World Snooker Tour 2026/27: UK Championship, from 4th Dec to 6th Dec 2026.</desc>
   </programme>
-  <programme start="20261206063000 +0800" stop="20261206103000 +0800" channel="819.astro">
-    <title lang="en">ATP 1000&#x27;s: Rolex Shanghai Masters: Day 8: Session 2</title>
-    <desc lang="en">ATP Tour 1000&#x27;s: Rolex Shanghai Masters 2026: Day 8: Session 2, from Qi Zhong Tennis Center, Shanghai.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206113000 +0800" channel="819.astro">
-    <title lang="en">ATP 1000&#x27;s: Rolex Shanghai Masters: Day 9: Session 1</title>
-    <desc lang="en">ATP Tour 1000&#x27;s: Rolex Shanghai Masters 2026: Day 9: Session 1 , from Qi Zhong Tennis Center, Shanghai.</desc>
-  </programme>
   <programme start="20261206113000 +0800" stop="20261206131000 +0800" channel="819.astro">
     <title lang="en">ATP 1000&#x27;s: Rolex Shanghai Masters: Day 9: Session 2</title>
     <desc lang="en">ATP Tour 1000&#x27;s: Rolex Shanghai Masters 2026: Day 9: Session 2, from Qi Zhong Tennis Center, Shanghai.</desc>
@@ -96455,10 +95203,6 @@
   <programme start="20261213020000 +0800" stop="20261213060000 +0800" channel="819.astro">
     <title lang="en">(L) Next Gen ATP Finals: Day 4: SFs</title>
     <desc lang="en">LIVE: Next Gen ATP Finals 2026: Day 4: Semi Final: Evening, from PalaCalafiore, Reggio Calabria.</desc>
-  </programme>
-  <programme start="20261206094000 +0800" stop="20261206104000 +0800" channel="820.astro">
-    <title lang="en">Formula 1 Qualifying 2026</title>
-    <desc lang="en">Formula 1 Qualifying 2026 : FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026</desc>
   </programme>
   <programme start="20261206104000 +0800" stop="20261206124000 +0800" channel="820.astro">
     <title lang="en">(D) Gran Turismo World Series 2026</title>
@@ -97011,30 +95755,6 @@
   <programme start="20261213035500 +0800" stop="20261213060000 +0800" channel="820.astro">
     <title lang="en">(L) LaLiga : Real Betis Vs Racing De Santander</title>
     <desc lang="en">LIVE: LaLiga 2026/27 : Real Betis vs Racing de Santander</desc>
-  </programme>
-  <programme start="20261206092500 +0800" stop="20261206095000 +0800" channel="821.astro">
-    <title lang="en">(D) HSBC SVNS Series : Spain Vs Australia Cape Town Day 1, Men</title>
-    <desc lang="en">HSBC SVNS Series 2027 : Spain vs Australia Cape Town Day 1, Men</desc>
-  </programme>
-  <programme start="20261206095000 +0800" stop="20261206101500 +0800" channel="821.astro">
-    <title lang="en">(D) HSBC SVNS Series : Argentina Vs South Africa Cape Town Day 1, Men</title>
-    <desc lang="en">HSBC SVNS Series 2027 : Argentina vs South Africa Cape Town Day 1, Men</desc>
-  </programme>
-  <programme start="20261206101500 +0800" stop="20261206104000 +0800" channel="821.astro">
-    <title lang="en">(D) HSBC SVNS Series : Japan Vs Canada Cape Town Day 1, Women</title>
-    <desc lang="en">HSBC SVNS Series 2027 : Japan vs Canada Cape Town Day 1, Women</desc>
-  </programme>
-  <programme start="20261206104000 +0800" stop="20261206110500 +0800" channel="821.astro">
-    <title lang="en">(D) HSBC SVNS Series : USA Vs France Cape Town Day 1, Women</title>
-    <desc lang="en">HSBC SVNS Series 2027 : USA vs France Cape Town Day 1, Women</desc>
-  </programme>
-  <programme start="20261206110500 +0800" stop="20261206113000 +0800" channel="821.astro">
-    <title lang="en">(D) HSBC SVNS Series : New Zealand Vs Fiji Cape Town Day 1, Women</title>
-    <desc lang="en">HSBC SVNS Series 2027 : New Zealand vs Fiji Cape Town Day 1, Women</desc>
-  </programme>
-  <programme start="20261206113000 +0800" stop="20261206115500 +0800" channel="821.astro">
-    <title lang="en">(D) HSBC SVNS Series : Australia Vs Spain Cape Town Day 1, Women</title>
-    <desc lang="en">HSBC SVNS Series 2027 : Australia vs Spain Cape Town Day 1, Women</desc>
   </programme>
   <programme start="20261206115500 +0800" stop="20261206122000 +0800" channel="821.astro">
     <title lang="en">HSBC SVNS Series : Fiji Vs USA Cape Town Day 1, Men</title>
@@ -97692,10 +96412,6 @@
     <title lang="en">(L) LaLiga 2 : Las Palmas Vs Celta Fortuna</title>
     <desc lang="en">LIVE: LaLiga 2 2026/27 : Las Palmas vs Celta Fortuna</desc>
   </programme>
-  <programme start="20261206092000 +0800" stop="20261206111000 +0800" channel="822.astro">
-    <title lang="en">(D) Bundesliga : Freiburg Vs Hoffenheim</title>
-    <desc lang="en">Bundesliga 2026/27: Freiburg vs Hoffenheim</desc>
-  </programme>
   <programme start="20261206111000 +0800" stop="20261206130000 +0800" channel="822.astro">
     <title lang="en">(D) Bundesliga : Augsburg Vs Cologne</title>
     <desc lang="en">Bundesliga 2026/27: Augsburg vs Cologne</desc>
@@ -98255,14 +96971,6 @@
   <programme start="20261213053000 +0800" stop="20261213073000 +0800" channel="822.astro">
     <title lang="en">UEL : Ararat-Armenia Vs NEC - MD6</title>
     <desc lang="en">UEFA Europa League 2026/27: Ararat-Armenia vs NEC - MD6</desc>
-  </programme>
-  <programme start="20261206083000 +0800" stop="20261206103000 +0800" channel="826.astro">
-    <title lang="en">Serie a Women 2026/27</title>
-    <desc lang="en">Serie A Women is the highest league of women&#x27;s football in Italy. watch Napoli v Milan.</desc>
-  </programme>
-  <programme start="20261206103000 +0800" stop="20261206110000 +0800" channel="826.astro">
-    <title lang="en">Heroines</title>
-    <desc lang="en">The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women&#x27;s sport.</desc>
   </programme>
   <programme start="20261206110000 +0800" stop="20261206130000 +0800" channel="826.astro">
     <title lang="en">WSWC 27 Gr. a</title>
@@ -99000,26 +97708,6 @@
     <title lang="en">(L) Grant Thornton Invitational Day 2</title>
     <desc lang="en">LIVE: Grant Thornton Invitational 2026 tournament at The Ritz-Carlton Naples, Tiburon in Naples, Florida.</desc>
   </programme>
-  <programme start="20261206094000 +0800" stop="20261206100400 +0800" channel="832.astro">
-    <title lang="en">Highlights: M19: ADKR Vs GG ILT20 2026</title>
-    <desc lang="en">Watch the highlights from Match 19 between Abu Dhabi Knight Riders and Gulf Giants in ILT20 2026.</desc>
-  </programme>
-  <programme start="20261206100400 +0800" stop="20261206103200 +0800" channel="832.astro">
-    <title lang="en">Highlights: NZ Vs IND, 5th ODI India Tour of New Zealand, 2026</title>
-    <desc lang="en">Watch the highlights from the 5th ODI between New Zealand and India.</desc>
-  </programme>
-  <programme start="20261206103200 +0800" stop="20261206105600 +0800" channel="832.astro">
-    <title lang="en">Highlights: M18: SW Vs DV ILT20 2026</title>
-    <desc lang="en">Watch the highlights from Match 18 between Sharjah Warriorz and Desert Vipers in ILT20 2026.</desc>
-  </programme>
-  <programme start="20261206105600 +0800" stop="20261206112600 +0800" channel="832.astro">
-    <title lang="en">Highlights: NZ Vs IND, 3rd T20I India Tour of New Zealand, 2026</title>
-    <desc lang="en">Watch the highlights from the 3rd T20I between New Zealand and India.</desc>
-  </programme>
-  <programme start="20261206112600 +0800" stop="20261206115000 +0800" channel="832.astro">
-    <title lang="en">Highlights: M17: ADKR Vs GG ILT20 2026</title>
-    <desc lang="en">Watch the highlights from Match 17 between Abu Dhabi Knight Riders and Gulf Giants in ILT20 2026.</desc>
-  </programme>
   <programme start="20261206115000 +0800" stop="20261206121400 +0800" channel="832.astro">
     <title lang="en">Highlights: M8: IND A Vs PAK A ACC Men&#x27;s Asia Cup Rising Stars 2026</title>
     <desc lang="en">Watch the highlights from Match 8 between India A and Pakistan A in the ACC Men&#x27;s Asia Cup Rising Stars 2026.</desc>
@@ -99735,14 +98423,6 @@
   <programme start="20261213044500 +0800" stop="20261213062800 +0800" channel="832.astro">
     <title lang="en">Highlights: PAK Vs SL, 1st Test Sri Lanka Tour of Pakistan, 2026</title>
     <desc lang="en">Watch the highlights from the 1st Test between Pakistan and Sri Lanka.</desc>
-  </programme>
-  <programme start="20261206094200 +0800" stop="20261206101200 +0800" channel="833.astro">
-    <title lang="en">5 and 6 Nations Classics: 2009 - Wales V Ireland</title>
-    <desc lang="en">A look at some of the best matches in the history of rugby&#x27;s Six Nations.</desc>
-  </programme>
-  <programme start="20261206101200 +0800" stop="20261206104200 +0800" channel="833.astro">
-    <title lang="en">5 and 6 Nations Classics: 1998 - England V Wales</title>
-    <desc lang="en">A look at some of the best matches in the history of rugby&#x27;s Six Nations.</desc>
   </programme>
   <programme start="20261206104200 +0800" stop="20261206123200 +0800" channel="833.astro">
     <title lang="en">United Rugby Championship: Scarlets V Connacht</title>
